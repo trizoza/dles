@@ -2382,6 +2382,12 @@
     "category": "Numbers and Logic"
   },
   {
+    "name": "Artifact Guesser",
+    "description": "You're shown photos of a real museum artifact from several angles, then place its country of origin on a world map and estimate the year it dates to on a timeline spanning 3000 BC to the present. The closer your location and date guesses, the more points you score across 5 rounds, up to 1,000 total.",
+    "url": "https://artifactguesser.com",
+    "category": "History"
+  },
+  {
     "name": "Capitrail",
     "description": "Navigate a 5-stop trail between world capitals: for each leg, set a compass bearing and estimate the distance from your current point to the target capital, then submit. Each round resumes from wherever your last guess landed rather than the true location, and points are scored on accuracy across all 5 rounds.",
     "url": "https://guessdash.com/capitrail",
