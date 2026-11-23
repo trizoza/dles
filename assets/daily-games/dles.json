@@ -1,5 +1,59 @@
 [
   {
+    "name": "Stow",
+    "description": "Move around a grid and push every box onto a ring. You push 1 box at a time and can never pull. Walking is free, but pushes are limited to the fewest the puzzle needs plus 4. Some days add colored boxes that must reach rings of their own color, or arrow tiles you can enter from any side but only leave the way they point. Puzzles get harder from Monday to Sunday.",
+    "url": "https://stow.day",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Flagdle.com",
+    "description": "Work through 9 rounds on 1 mystery country. First name it from its flag, hidden behind 9 tiles with 1 more revealed after each wrong guess, in 8 tries. Each miss also shows the guessed country's continent, its distance and direction from the answer, and whether the answer has more or fewer people. Then answer 8 rounds about the same country: its shape, coat of arms, capital, a neighbor's flag, population and currency, GDP per capita, languages and land area. Each round scores by how few attempts you used, for a total out of 9.",
+    "url": "https://flagdle.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Wordsmith",
+    "description": "Play 5 rounds of 30 seconds each. Every round gives a part of speech, letters the word must start or end with, and a goal. In a longest round, type the longest real word that fits, worth 10 points a letter. In a rarest round, the less common your word, the more it scores. Only dictionary headwords count, so RUN is accepted and RUNNING is not.",
+    "url": "https://dailyjoe.games/wordsmith",
+    "category": "Words"
+  },
+  {
+    "name": "Daily Animal",
+    "description": "Name a secret animal in 6 guesses. Each guess is drawn on a tree of life (phylum, class, order, family, genus) that shows the rank where it splits from the answer, and later guesses must stay on the branch you have found. Tiles turn green when your guess shares the answer's biome, continents, pattern, main color, diet, active time, body covering or eggs versus live young, and arrows point toward its weight, number of legs and conservation status.",
+    "url": "https://trivi.gg/quiz/daily/animal",
+    "category": "Nature"
+  },
+  {
+    "name": "Daily Country",
+    "description": "Name a secret country in 5 guesses. Each guess is compared with the answer on distance, continent, population, area, GDP per person, flag colors, official languages, coastline, main religion, number of land borders and currency. Green means an exact match, yellow means a country within 930 miles or some shared flag colors or languages, and arrows show whether the answer's figure is higher or lower.",
+    "url": "https://trivi.gg/quiz/daily/country",
+    "category": "Geography"
+  },
+  {
+    "name": "Hybrids",
+    "description": "Place every flower tile into a board of hexagon slots linked by edges. Each edge names a trait (petal count, petal shape, color or center), and the 2 flowers it links must share it. The puzzle is solved when all edges are satisfied.",
+    "url": "https://hybrids.rudyp.dev",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Techle",
+    "description": "Name a mystery tech device from its spec sheet in 6 guesses. The sheet has 6 rows: category, release date, display, chip, launch price and a final hint. Only the category is open at the start, and each wrong guess or skip unlocks the next row.",
+    "url": "https://www.technobezz.com/games/techle?utm_source=dles_gg&utm_medium=referral&utm_campaign=games_learning_launch_2026_08",
+    "category": "Guessing"
+  },
+  {
+    "name": "Polyglobe: Guess the Language",
+    "description": "Hear a short clip of someone speaking and drop a pin on the world map where you think that language is spoken. A pin in the right region scores 5,000 points, a pin anywhere else the language is spoken scores at least 3,000, and the closer you land, the more you score. 5 clips a day from 117 languages, and after each guess you see the answer, the words from the clip and a fun fact about the language.",
+    "url": "https://polyglobe.io",
+    "category": "Geography"
+  },
+  {
+    "name": "Huedle",
+    "description": "Swap tiles on a 5×5 grid until the 25 shades form one smooth color gradient, with hue shifting across each row and lightness down each column. The solved board shows for a moment before it shuffles, and 4 starred tiles, one in each quadrant, stay fixed as reference points. Tap 2 tiles or drag one onto another to swap them, and a tile in its correct spot gets a check mark and locks. Swaps are unlimited, and a timer and move counter track your solve.",
+    "url": "https://huedle.day",
+    "category": "Colors"
+  },
+  {
     "name": "Foldlet",
     "description": "Walk an astronaut through a small blocky world to the exit, a spinning tesseract. Besides walking, you can fold the world down a dimension or unfold it back up, between 4D, 3D, 2D and a single line in 1D. Folding stacks the world's layers, so the floor of any layer can hold you up and the wall of any layer can block you, which is how you cross gaps. Keys open doors, plates hold gates open, stairs climb between storeys and ramps hop between slices of the 4th dimension. There's no undo, the fewer moves and folds you use, the better, and puzzles get harder from Monday to Sunday.",
     "url": "https://foldlet.net",
@@ -3456,12 +3510,6 @@
     "category": "Words"
   },
   {
-    "name": "Zeldle",
-    "description": "Guess the mystery Zelda item, game, character and sword in 4 separate modes. Each guess is compared on attributes such as release year, platform, sales and developer, and every attribute is marked correct, partially correct or incorrect, with arrows showing whether the answer comes before or after.",
-    "url": "https://zeldle.xyz",
-    "category": "Video Games"
-  },
-  {
     "name": "VideoPuzzle",
     "description": "Unscramble a looping video cut into a grid of tiles. Swap 2 tiles by dragging or tapping them, or use the arrows to shift every tile in one direction. Fewer moves earn more stars.",
     "url": "https://videopuzzle.org",
@@ -5242,12 +5290,6 @@
     "description": "Work through 3 linked sudoku grids in one sitting, a 4x4 that becomes a 6x6 and then a 9x9. Each grid has exactly 1 solution, and finishing one transforms it into the next size up. Total time is what sets your place on the leaderboard.",
     "url": "https://coffeefirst.games/sudoku-shift",
     "category": "Numbers and Logic"
-  },
-  {
-    "name": "Blackmythdle",
-    "description": "Name the hidden boss from Black Myth: Wukong with unlimited guesses. Every guess is scored on 9 attributes including map, type, difficulty, HP, whether the fight runs to 2 phases, whether it is hidden, and its weaknesses, resistances and immunities. Green is an exact match, yellow a partial one on the multi-value columns and red a miss, while arrows point higher or lower on the numbers. A weakness is revealed after 6 tries and the difficulty after 9.",
-    "url": "https://blackmythdle.com/",
-    "category": "Video Games"
   },
   {
     "name": "Figurdle",
