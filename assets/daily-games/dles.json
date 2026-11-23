@@ -1,5 +1,11 @@
 [
   {
+    "name": "Plonk",
+    "description": "Place 5 words on a line between 2 opposite poles, such as cheap and luxury, each where you feel it belongs. Every word scores up to 20 points, more the closer it lands to the Oracle's reference rating, for up to 100 in total. The results show where the Oracle and the average player put each word.",
+    "url": "https://wordplonk.com",
+    "category": "Words"
+  },
+  {
     "name": "Stow",
     "description": "Move around a grid and push every box onto a ring. You push 1 box at a time and can never pull. Walking is free, but pushes are limited to the fewest the puzzle needs plus 4. Some days add colored boxes that must reach rings of their own color, or arrow tiles you can enter from any side but only leave the way they point. Puzzles get harder from Monday to Sunday.",
     "url": "https://stow.day",
@@ -824,7 +830,7 @@
   {
     "name": "Zip Blitz",
     "description": "Answer 50 general knowledge questions in 5 rounds of 10 that get harder as you go, from Opener through Easy, Tricky and Hard to Brutal. Each question has 4 options and 15 seconds on the clock. A correct answer in the first 5 seconds earns the full 10 points, then 1 point less for every second after that, down to 1, while a wrong answer or a timeout scores 0. The Opener plays without signing up, a free account opens the first 3 rounds, and Hard and Brutal need a paid subscription.",
-    "url": "https://zip-blitz.com/play",
+    "url": "https://zip-blitz.com",
     "category": "Trivia"
   },
   {
@@ -2376,12 +2382,6 @@
     "category": "Numbers and Logic"
   },
   {
-    "name": "Artifact Guesser",
-    "description": "You're shown photos of a real museum artifact from several angles, then place its country of origin on a world map and estimate the year it dates to on a timeline spanning 3000 BC to the present. The closer your location and date guesses, the more points you score across 5 rounds, up to 1,000 total.",
-    "url": "https://artifactguesser.com",
-    "category": "History"
-  },
-  {
     "name": "Capitrail",
     "description": "Navigate a 5-stop trail between world capitals: for each leg, set a compass bearing and estimate the distance from your current point to the target capital, then submit. Each round resumes from wherever your last guess landed rather than the true location, and points are scored on accuracy across all 5 rounds.",
     "url": "https://guessdash.com/capitrail",
@@ -3886,12 +3886,6 @@
     "description": "Fill a 3 by 3 grid with 9 animals, each matching both its row and column categories, such as a color it can be, a letter in its name or whether it lays eggs. Each correct animal scores 1 point for a maximum of 9, and finding the day's answer, which fits every category, earns a star.",
     "url": "https://flagdoku.com/wildlife.html",
     "category": "Nature"
-  },
-  {
-    "name": "WRDLINK",
-    "description": "Turn the start word into the target word by changing exactly 1 letter per step. Every step must be a valid word, no word can repeat, and you have at most 8 steps. Solve 3 levels a day.",
-    "url": "https://www.wrdlink.io",
-    "category": "Words"
   },
   {
     "name": "nibble.games - Swapple",
