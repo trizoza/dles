@@ -1,5 +1,47 @@
 [
   {
+    "name": "おぼろゲー",
+    "description": "Guess a retro game released in Japan in 8 tries, picking each guess from a list of titles. Every guess is compared with the answer on release year, console, publisher, genre and series. Green means a match, yellow means close (within 3 years, or a console from the same company) and grey means no match, and an arrow on the year shows whether the answer is newer or older. The game is in Japanese.",
+    "url": "https://oboroge.app",
+    "category": "Video Games"
+  },
+  {
+    "name": "Baffle",
+    "description": "Work out what a real, unlabeled object from a museum archive is from its photo. Type its name, or describe it when you are stumped, and an AI scores how close you got, with more correct details scoring higher. A hint costs 20 points.",
+    "url": "https://baffle.games",
+    "category": "Guessing"
+  },
+  {
+    "name": "SortStreak",
+    "description": "Sort colored pieces on wooden pegs so each peg holds a single color. Tap a piece, then tap an empty peg or one with the same color on top to move it there. Each color has its own shape. Finish within the move goal for 3 stars. Undo is free, but starting and every restart cost 1 of 3 hearts.",
+    "url": "https://sortstreak.com",
+    "category": "Colors"
+  },
+  {
+    "name": "Whodunchat",
+    "description": "Enter any Twitch channel to open cases built from its real chat logs. In the main case, each of 10 exhibits shows a real chat message with its date, and you pick which of 3 chatters typed it before the timer runs out. Other cases and endless modes vary the format.",
+    "url": "https://whodunchat.ducksaint.com",
+    "category": "Guessing"
+  },
+  {
+    "name": "Cross Spin",
+    "description": "Fill a small crossword grid with words that fit its 2 category clues, such as a word containing L and a word starting with P. A word turns green once it matches a category. Spin the board to turn the grid and look at it another way, since every puzzle has more than one solution. Finish as fast as you can.",
+    "url": "https://crossspingame.com",
+    "category": "Words"
+  },
+  {
+    "name": "Mise by Getting Warmer Games",
+    "description": "Name a hidden dish from its ingredients. You start with 1 ingredient, and every wrong guess or skip reveals another, from the least obvious to the giveaway, up to 6. The fewer ingredients you need, the better your score.",
+    "url": "https://gettingwarmergames.com/mise",
+    "category": "Food"
+  },
+  {
+    "name": "Save the Wedding!",
+    "description": "Guests sit around round tables, each guest with a drama score and each table with a drama limit. Swap any 2 guests until every couple sits side by side, no feuding guests sit side by side, and no table's total drama goes over its limit, all before your moves run out. There are 3 boards, from easy to hard.",
+    "url": "https://savethewedding.com",
+    "category": "Numbers and Logic"
+  },
+  {
     "name": "Plonk",
     "description": "Place 5 words on a line between 2 opposite poles, such as cheap and luxury, each where you feel it belongs. Every word scores up to 20 points, more the closer it lands to the Oracle's reference rating, for up to 100 in total. The results show where the Oracle and the average player put each word.",
     "url": "https://wordplonk.com",
@@ -2400,6 +2442,12 @@
     "category": "Sports"
   },
   {
+    "name": "Picguessr",
+    "description": "Identify the mystery pop-culture character from a heavily zoomed-in image in 4 guesses — each wrong answer reveals more of the picture, and a first-try win earns the full 5 points. The pool spans 1,600+ characters across cartoons, TV series, movies, video games, manga & anime, and comics, with streaks, leaderboards, and extra classic and infinite modes.",
+    "url": "https://picguessr.io",
+    "category": "Movies and Series"
+  },
+  {
     "name": "Color Memory Game",
     "description": "A color flashes for 4 seconds, then vanishes — recreate it from memory with hue, saturation, and brightness sliders. 5 rounds, each scored 0–10 by perceptual color difference, up to 50 points. Everyone gets the same 5 colors, with one leaderboard run, streaks, country rankings, and 18 variants from speed and gradient to multiplayer rooms.",
     "url": "https://www.colormemorygame.com",
@@ -3516,6 +3564,12 @@
     "category": "Words"
   },
   {
+    "name": "Zeldle",
+    "description": "Guess the mystery Zelda item, game, character and sword in 4 separate modes. Each guess is compared on attributes such as release year, platform, sales and developer, and every attribute is marked correct, partially correct or incorrect, with arrows showing whether the answer comes before or after.",
+    "url": "https://zeldle.xyz",
+    "category": "Video Games"
+  },
+  {
     "name": "VideoPuzzle",
     "description": "Unscramble a looping video cut into a grid of tiles. Swap 2 tiles by dragging or tapping them, or use the arrows to shift every tile in one direction. Fewer moves earn more stars.",
     "url": "https://videopuzzle.org",
@@ -3874,6 +3928,18 @@
     "description": "Guess the Valorant agent, with each guess compared to the answer on gender, species, role, origin and release year. Other modes identify an agent from an ability or emojis, a weapon skin from an image, and a map location from a screenshot.",
     "url": "https://valodle.eu",
     "category": "Video Games"
+  },
+  {
+    "name": "Word Zip",
+    "description": "Build as many words as you can by alternating between two pools of letters.",
+    "url": "https://www.wfhgames.com/word-zip",
+    "category": "Words"
+  },
+  {
+    "name": "TV Circuit",
+    "description": "Connect the two TV actors in the fewest links possible.",
+    "url": "https://www.wfhgames.com/tv-circuit",
+    "category": "Movies and Series"
   },
   {
     "name": "Sortdle",
@@ -4626,6 +4692,12 @@
     "category": "Geography"
   },
   {
+    "name": "Cinema Circuit",
+    "description": "Connect the two movie actors in the fewest links possible.",
+    "url": "https://www.wfhgames.com/cinema-circuit",
+    "category": "Movies and Series"
+  },
+  {
     "name": "Compound Your Joy",
     "description": "Rearrange a chain of 8 words so that every neighbouring pair reads as a common 2 word phrase. The ends are fixed and you have 5 moves to sort the middle.",
     "url": "https://onelook.com/?loc=rd&w=cyj",
@@ -5188,6 +5260,12 @@
     "description": "Guess a food or drink word in 6 tries, with colour feedback on each letter. The new mode takes 4, 5 or 6 letter answers and sizes the grid to match, and a classic mode sticks to 5.",
     "url": "https://breadle.us",
     "category": "Food"
+  },
+  {
+    "name": "GuessTheMovie.me",
+    "description": "Guess the movie based on its reviews on Letterboxd.",
+    "url": "https://guessthemovie.me",
+    "category": "Movies and Series"
   },
   {
     "name": "Fishdle",
@@ -6826,6 +6904,12 @@
     "description": "Build a chain that links a start word to an end word, where each 5-letter link is an anagram of the previous word with exactly one letter changed. Work out which letter to swap at each step to complete the chain.",
     "url": "https://puzzletrail.games/puzzles/chainagram",
     "category": "Words"
+  },
+  {
+    "name": "CFBordle",
+    "description": "Guess the day's 5-letter college football word in 6 tries. Each guess scores Wordle-style — green for a right letter in the right spot, yellow for a right letter in the wrong spot, gray for absent.",
+    "url": "https://cfbordle.redditcfb.com/",
+    "category": "Sports"
   },
   {
     "name": "Cell Tower",
