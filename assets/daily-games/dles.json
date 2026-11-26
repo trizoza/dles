@@ -1,5 +1,53 @@
 [
   {
+    "name": "Curryillion",
+    "description": "Answer 7 basketball prompts about players, teams and stats, with 24 seconds each. Keep typing names until one is correct, since a wrong guess costs only time, though guesses per prompt are limited. Your first correct answer scores by how rarely other players give it, from 10 points for the obvious pick up to 70 for a half-court shot, and each prompt hides exactly 1 answer worth 100. A prompt with no correct answer when the clock runs out scores 0, and the maximum is 700.",
+    "url": "https://www.curryillion.com",
+    "category": "Sports"
+  },
+  {
+    "name": "By A Whisker",
+    "description": "Each of 7 rounds gives a target with a number attached, such as a movie of 120 minutes or less. Type something that fits within 25 seconds and the game looks up its number for you. Landing on the target or just inside it scores 100, points drop the further away you land, and crossing to the wrong side busts for 0. Just Shy mode keeps every answer at or below the target, Just Over mode at or above it.",
+    "url": "https://byawhisker.io",
+    "category": "Trivia"
+  },
+  {
+    "name": "PokédlePlus",
+    "description": "Guess the Pokémon of the day in 4 daily modes. In Classic, each guessed Pokémon is compared with the answer on traits like type and generation, green for an exact match and red for a miss. Emojis hides it behind emoji clues and Zoom behind a zoomed-in image. In Moves, guess the move of the day as its type, damage class, accuracy and power are revealed with each wrong guess. Unlimited modes add picking a Pokémon from its cry out of 2 options and choosing which of 2 Pokémon has the higher stat.",
+    "url": "https://pokedleplus.com/en",
+    "category": "Video Games"
+  },
+  {
+    "name": "Theatle Jacket Peek",
+    "description": "Guess the Theatrhythm Final Bar Line song from a zoomed-in crop of its cover art in 6 tries. Each wrong guess is compared with the answer on series, stage type, volume, peak rating and title length, showing exact matches, close matches and misses, and whether the answer is higher or lower on the number columns.",
+    "url": "https://tffscores.com/activities/jacket-peek/daily",
+    "category": "Video Games"
+  },
+  {
+    "name": "Theatle",
+    "description": "Guess the hidden song from Theatrhythm Final Bar Line in 6 tries. Each guess is compared with the answer on series, stage type, volume, peak rating and title length. Every column shows an exact match, a close match or a miss, and the number columns show whether the answer is higher or lower.",
+    "url": "https://tffscores.com/activities/theatle/daily",
+    "category": "Video Games"
+  },
+  {
+    "name": "Word Web",
+    "description": "Start with 3 unconnected 5-letter words. Add new 5-letter words, each differing by exactly 1 letter from a word already in the web, until all 3 starting words are linked into one web. Use as few added words as possible, measured against a par and a perfect score.",
+    "url": "https://www.randomlittlepuzzles.com/word-web",
+    "category": "Words"
+  },
+  {
+    "name": "CrossMapQuest",
+    "description": "Each of 5 rounds pairs a fixed fact about a country, such as fewer than 1 million tourists a year, with a statistic where it ranks in the top or bottom share of the world. Find a country that matches both and click it on a 3D globe. You get 5 attempts per round, each wrong pick costs a heart, and countries that fewer players pick earn bonus points.",
+    "url": "https://crossmapquest.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Squirrle",
+    "description": "Each turn, add 1 of 3 new letters to your 4 current letters and spell a word of 3 to 5 letters, never repeating a word. With a 4-letter word, those 4 letters carry over to the next turn and the spare one is set aside. With a 5-letter word, you set aside any 1 of the 5 and keep the other 4. A 3-letter word sets nothing aside, you keep it plus 1 spare and the other spare is discarded. After 6 turns, or sooner if you give up, spell the longest word you can from the letters you set aside. Its length is your score.",
+    "url": "https://willriceauthor.com/play/digital/squirrle",
+    "category": "Words"
+  },
+  {
     "name": "おぼろゲー",
     "description": "Guess a retro game released in Japan in 8 tries, picking each guess from a list of titles. Every guess is compared with the answer on release year, console, publisher, genre and series. Green means a match, yellow means close (within 3 years, or a console from the same company) and grey means no match, and an arrow on the year shows whether the answer is newer or older. The game is in Japanese.",
     "url": "https://oboroge.app",
@@ -2502,9 +2550,9 @@
     "category": "Words"
   },
   {
-    "name": "Lazy River",
+    "name": "Loopy River",
     "description": "Trace a single continuous loop through every cell of the grid, building on the path segments already filled in. Drag to draw or erase the river and tap a cell to mark an X where the loop cannot pass.",
-    "url": "https://inkwellgames.com/games/lazy-river",
+    "url": "https://inkwellgames.com/games/loopy-river",
     "category": "Numbers and Logic"
   },
   {
