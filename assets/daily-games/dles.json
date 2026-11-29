@@ -1,5 +1,95 @@
 [
   {
+    "name": "Kablamagram",
+    "description": "Trace words of 3 or more letters through touching tiles on a letter grid, in any direction including diagonally, using each tile once per word. You get 10 moves, and every word and every swap of 2 neighboring tiles costs 1 of them. A word scores its length squared, with Q, X and Z counting as 2 letters. Used tiles explode and new letters fall in from the top. Words of 6 or more letters leave a power tile behind: a wildcard, a ×2 or ×3 multiplier, or a bomb that blows up the tiles around it for bonus points.",
+    "url": "https://kablamagram.com",
+    "category": "Words"
+  },
+  {
+    "name": "twonym",
+    "description": "The shuffled letters split into 2 synonyms that use every letter between them. Spell either one, and the letters left over make the other. Each letter is checked as soon as you place it: green for the right letter in the right spot, yellow for a letter in the word but in the wrong spot, gray for a letter not in the word. Every wrong move costs a penalty, so aim to finish with as few as possible. Normal mode offers hints at 1 penalty each, hard mode has none.",
+    "url": "https://twonym.com",
+    "category": "Words"
+  },
+  {
+    "name": "Günün Kelimesi",
+    "description": "Guess a hidden 5-letter Turkish word, typing Turkish letters such as ç, ğ and ş. After each guess, green marks a letter in the right spot, yellow a letter in the word but in the wrong spot, and grey a letter that is not in the word or is repeated more often than the word holds it. The game of the day is picked in the mode menu, beside 1,000 levels and free play.",
+    "url": "https://www.insanabakinca.com/p/zeka-gelistirme.html#oyun-gunun-kelimesi",
+    "category": "Words"
+  },
+  {
+    "name": "Daily Holes",
+    "description": "Play a 9-hole golf course that is the same for everyone. For each shot, pick a club, set your line and stop the swing meter to choose the power, allowing for wind, water, bunkers and roll. Land inside the rings around the hole and the putts are played for you, with the inner rings costing fewer strokes.",
+    "url": "https://dailyholes.com",
+    "category": "Sports"
+  },
+  {
+    "name": "Witty Ditty",
+    "description": "Read a clue and name the 2 rhyming words it points to, with the letter count of each word given. There are 4 puzzles, from Easy to Very Hard. Easy, Medium and Hard allow 5 attempts, each marked incorrect, partly correct or correct, while Very Hard allows unlimited guesses but only a few hints. Hints reveal letters of the answer.",
+    "url": "https://playwittyditty.com",
+    "category": "Words"
+  },
+  {
+    "name": "When?",
+    "description": "Place 5 events, inventions and buildings on a timeline from 3000 BC to today, each shown as 1 line of text and a silhouette. Drag the pin or type the year, with 1 shot per event, and the reveal shows how many years too early or too late you were. When only a span of years is known, any year inside it counts.",
+    "url": "https://when.roughly.is",
+    "category": "History"
+  },
+  {
+    "name": "How wide?",
+    "description": "Scale the outline of a city until it covers as much ground as it really does next to a reference city drawn at the same scale, across 5 pairs. Size is measured on the built-up area, the connected ground of buildings and streets, not the official city limits. Drag the corner handle or type the factor, then see the true area and how many times off you were.",
+    "url": "https://howwide.roughly.is",
+    "category": "Geography"
+  },
+  {
+    "name": "Where?",
+    "description": "Place each of 5 animals on an unlabeled world map with a single pin, going by its silhouette, common name and scientific name. A pin inside the animal's range is a hit, and anywhere else the miss is the distance to the nearest edge of the range. The reveal draws the real range and shows where other players put their pins.",
+    "url": "https://where.roughly.is",
+    "category": "Nature"
+  },
+  {
+    "name": "Which way?",
+    "description": "Draw rivers and mountain ranges from memory in a single stroke on a map that shows only coastlines and lakes, and tap where a capital city lies. There are 5 tasks: a river, a mountain range, a capital, a river and a mountain range. The real course is then drawn over yours with the distance you were off.",
+    "url": "https://whichway.roughly.is",
+    "category": "Geography"
+  },
+  {
+    "name": "How sweet?",
+    "description": "Estimate the sugar in 5 real foods and drinks, each in a real portion, by stacking 4 g sugar cubes. The real stack then appears beside yours with how many times off you were, and where the product sits among others of its kind. The 5 portions come from 5 sugar bands, from almost none to over 100 g, in a mixed order.",
+    "url": "https://howsweet.roughly.is",
+    "category": "Food"
+  },
+  {
+    "name": "Around Here Somewhere",
+    "description": "Find the day's target, such as a water slide, anywhere in Google Street View. Tap the world map to drop onto the nearest street, then look around and walk until you spot it. Frame it clearly in view and submit, with 3 guesses to get it accepted.",
+    "url": "https://aroundheresomewhere.co",
+    "category": "Geography"
+  },
+  {
+    "name": "Elomental",
+    "description": "Fill a 9x9 grid so every row, column and 3x3 box holds the digits 1 to 9 exactly once, starting from the digits already given. Everyone gets the same grid each day, and a calendar keeps the month's earlier grids to replay. Outside the daily, 1v1 races and ranked solo play move an Elo rating.",
+    "url": "https://elomental.online/daily",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Moonshot",
+    "description": "Play 3 holes of golf across a field of planets. Drag back from the ball and release to shoot, pulling further for more power, and every planet's gravity bends the ball's flight. Each surface plays differently: grass gives a gentle landing, rock and ice send the ball bouncing on, sand soaks up the landing and weakens the next shot, and some bodies push the ball away. Sink each hole in as few strokes as you can against par. A second daily, Closest to the pin, gives 3 shots to stop the ball as near the hole as possible.",
+    "url": "https://moonshot.day",
+    "category": "Sports"
+  },
+  {
+    "name": "CinemixQuest",
+    "description": "Guess a movie from a 1-line plot clue in up to 5 tries, with each wrong guess costing a star and revealing another clue. Then put famous movies in order by release year, by box office and by critics' score, and finish with a second movie to guess from clues.",
+    "url": "https://cinemixquest.com",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Specdle",
+    "description": "Guess the day's graphics card or processor in 8 tries, with GPU days and CPU days taking turns. Type any real part and each of its specs is compared with the answer's: green for an exact match, yellow for close (within a year, or within 10% on price and power), and otherwise an arrow up when the answer is newer, pricier, has more memory or cores, draws more power or sits in a higher tier, and down when it's lower.",
+    "url": "https://specdle.com",
+    "category": "Guessing"
+  },
+  {
     "name": "Curryillion",
     "description": "Answer 7 basketball prompts about players, teams and stats, with 24 seconds each. Keep typing names until one is correct, since a wrong guess costs only time, though guesses per prompt are limited. Your first correct answer scores by how rarely other players give it, from 10 points for the obvious pick up to 70 for a half-court shot, and each prompt hides exactly 1 answer worth 100. A prompt with no correct answer when the clock runs out scores 0, and the maximum is 700.",
     "url": "https://www.curryillion.com",
