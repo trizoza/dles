@@ -1,5 +1,77 @@
 [
   {
+    "name": "SixtyPop",
+    "description": "A topic appears, such as movie stars, and word bubbles float up the screen for 60 seconds. Tap every bubble that fits the topic for 10 points, or 20 for a rare deep cut. Some bubbles are decoys that look right but don't fit, such as Lionel Messi among the movie stars. Popping one costs 15 points, freezes the board for a moment and breaks your streak, and each further decoy costs more. 3 right answers in a row double your points, rising to x3 at 6 and x4 at 10. After the round, the review explains why each decoy doesn't fit.",
+    "url": "https://sixtypop.com/daily",
+    "category": "Trivia"
+  },
+  {
+    "name": "Six Letter Workshop",
+    "description": "Make words of 3 to 6 letters from the same 6 letters, using each letter once per word. The board shows a blank row for every word hidden in the letters, grouped by length, and each word you find fills its row and scores points. Fill half the rows to reach the goal, then keep going for the rest, with no timer.",
+    "url": "https://six-letter-workshop.bahardesty1987.chatgpt.site",
+    "category": "Words"
+  },
+  {
+    "name": "Turn Order",
+    "description": "Get every piece onto the beacon of its color in as few moves as possible. Tap a piece to move it the way its arrow points. A Slider glides until something blocks it, and a Pusher steps 1 square, shoving any piece in front of it along. Every piece turns around after it moves, so the order you tap them in decides where they end up. Undo and Restart reset the board, but every move made still counts.",
+    "url": "https://morrowcade.com/turnorder",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Concepto",
+    "description": "Find the secret word by typing any word. Each guess gets a score from 0 to 100% for how close it is in meaning to the answer, a temperature from Frozen to Boiling, and a bridge word that links your guess to the answer, such as FRUIT between BANANA and APPLE. Follow the bridges and the rising scores to reach 100% in as few guesses as you can.",
+    "url": "https://conceptogame.com",
+    "category": "Words"
+  },
+  {
+    "name": "TIRDS",
+    "description": "Each of 3 puzzles gives a short clue, a handful of letter tiles and an empty grid of crossing slots. Drag the tiles into the grid to spell the words the clue hints at, so they cross where the grid shows, such as CAT and HAT sharing their A for the clue Dr. Seuss. A word turns green once it is right. The puzzles go from easy to hard, 6 free letters are shared across the 3 if you get stuck, and your time goes on a leaderboard.",
+    "url": "https://playtirds.com",
+    "category": "Words"
+  },
+  {
+    "name": "PaintSwirl",
+    "description": "Match a target color by pouring red, yellow, blue, white and black paint into a tin. Hold a dispenser to pour, with the stream thickening the longer you hold, or tap it for a single drop. The paints mix like real pigment, so blue and yellow make green. Press Mix once to stir it all into one color, with no retries, and the result scores out of 100 by how close it looks to the target. Each day has 3 colors, for a total out of 300.",
+    "url": "https://paintswirl.com",
+    "category": "Colors"
+  },
+  {
+    "name": "Boreen Scotland",
+    "description": "Name 1 thing that fits each of 7 prompts about Scotland, such as a Scottish island or a Scots word for rain, with 25 seconds per prompt. Wrong answers cost nothing, so keep trying until the time runs out, but the first right answer is the one you keep. Rarer answers take you further along the day's road, from 10 miles for the commonest to 100 miles for the rarest, so a perfect journey covers 700 miles. Everyone gets the same 7 prompts, one each from Scottish life, geography, music and entertainment, history, sport, words and culture, and general knowledge.",
+    "url": "https://boreen.scot",
+    "category": "Trivia"
+  },
+  {
+    "name": "Boreen England",
+    "description": "Name 1 thing that fits each of 7 prompts about England, such as a character from Gavin & Stacey or a slang word for money, with 25 seconds per prompt. Wrong answers cost nothing, so keep trying until the time runs out, but the first right answer is the one you keep. Rarer answers take you further along the day's road, from 10 miles for the commonest to 100 miles for the rarest, so a perfect journey covers 700 miles. Everyone gets the same 7 prompts, one each from English life, geography, music and entertainment, history, sport, words and culture, and general knowledge.",
+    "url": "https://boreen.co.uk",
+    "category": "Trivia"
+  },
+  {
+    "name": "Worsus",
+    "description": "Make 1 valid 5-letter word that keeps the day's letter in its given slot, scoring as many points as you can. Each letter is worth points from the day's table, with rare letters like Q and Z worth the most. You get 1 try, and a leaderboard ranks everyone who played the same puzzle.",
+    "url": "https://www.worsus.com",
+    "category": "Words"
+  },
+  {
+    "name": "Does Monday Work?",
+    "description": "Drag every event onto a monthly calendar so that all the rules are met. Each event has its own rules, such as starting on a weekday, and some span several days. More events, calendar-wide rules and disruptions that block dates appear as the schedule comes together. A rule shows green when it is met and red when it fails, and the puzzle is solved when every event is placed and every rule is green.",
+    "url": "https://www.doesmondaywork.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Who?",
+    "description": "Each of 5 rounds is a question from a published poll, such as whether U.S. adults like pineapple on pizza. Pick your own answer first, then guess how many of every 100 people asked gave a particular answer, usually yours, on a field of 100 dots or by typing. The reveal shows the published share, the polling institute and the sample, and a guess within the survey's margin of error counts as a bull's eye.",
+    "url": "https://who.roughly.is",
+    "category": "Guessing"
+  },
+  {
+    "name": "How expensive?",
+    "description": "Guess what an item cost in a given country and year, such as a litre of milk in Canada in 2026 or a cinema ticket in Tokyo in 1970. Drag the price scale or type the number, in your own currency. Each day has 5 prices from official price statistics, and the 5th always goes back in time. The reveal shows the real price and by what factor you were too high or too low.",
+    "url": "https://howexpensive.roughly.is",
+    "category": "Guessing"
+  },
+  {
     "name": "Kablamagram",
     "description": "Trace words of 3 or more letters through touching tiles on a letter grid, in any direction including diagonally, using each tile once per word. You get 10 moves, and every word and every swap of 2 neighboring tiles costs 1 of them. A word scores its length squared, with Q, X and Z counting as 2 letters. Used tiles explode and new letters fall in from the top. Words of 6 or more letters leave a power tile behind: a wildcard, a ×2 or ×3 multiplier, or a bomb that blows up the tiles around it for bonus points.",
     "url": "https://kablamagram.com",
@@ -272,13 +344,13 @@
   {
     "name": "Limina",
     "description": "Guess the hidden 5-letter word in 6 tries. Clues never show where a letter sits, only the order of the letters. A wrong guess that shares at least 2 letters with the hidden word reveals 1 pair of those letters. Green means the hidden word has them in the same order as your guess, orange means the opposite order, and purple means one of the 2 letters appears twice with the other somewhere in between. If your first 3 guesses earn no clue, the 3rd one comes with a free clue.",
-    "url": "https://liminawordgame.com/?utm_source=dlesgg&utm_medium=directory&utm_campaign=limina_trial",
+    "url": "https://liminawordgame.com",
     "category": "Words"
   },
   {
     "name": "Chuggy",
     "description": "Each of 7 stations shows an answer, such as Shakespeare, and you have 60 seconds to type a question it answers, as many as you like. The fewer players who asked the same question, the higher your train climbs, so \"Who wrote Romeo and Juliet?\" earns little while a rare angle earns up to 700 metres. A question the conductor does not accept costs nothing.",
-    "url": "https://chuggy.app/?ref=dlesgg",
+    "url": "https://chuggy.app",
     "category": "Trivia"
   },
   {
