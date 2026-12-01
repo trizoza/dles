@@ -1,5 +1,11 @@
 [
   {
+    "name": "The Limit Exists",
+    "description": "Each of 3 rounds sets a limit, such as 10, and deals 8 to 15 cards that each name something with a number, such as months starting with J. The numbers stay hidden, so you have to know or estimate them. Tap the cards you think add up to the limit, then lock in before the clock runs out, 90 seconds for the Easy and Medium rounds and 2 minutes for Hard. Hitting the limit exactly scores 1,000 points, every quarter of the limit you fall short halves your points, and going over scores 0.",
+    "url": "https://thelimitexists.io",
+    "category": "Trivia"
+  },
+  {
     "name": "SixtyPop",
     "description": "A topic appears, such as movie stars, and word bubbles float up the screen for 60 seconds. Tap every bubble that fits the topic for 10 points, or 20 for a rare deep cut. Some bubbles are decoys that look right but don't fit, such as Lionel Messi among the movie stars. Popping one costs 15 points, freezes the board for a moment and breaks your streak, and each further decoy costs more. 3 right answers in a row double your points, rising to x3 at 6 and x4 at 10. After the round, the review explains why each decoy doesn't fit.",
     "url": "https://sixtypop.com/daily",
