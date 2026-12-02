@@ -1,5 +1,53 @@
 [
   {
+    "name": "Starspell",
+    "description": "Play 3 rounds of 30 seconds, each with a letter rule such as starts with PRE or contains ND, and type as many English words that fit as you can. Every word scores by how uncommon it is, from 10 points for an everyday word up to 100 for an exceptional one, and each round hides 1 chosen word worth 200. Every form of a word counts on its own, so play, plays and playing are 3 answers. Your total sets how far your spaceship flies.",
+    "url": "https://starspell.io",
+    "category": "Words"
+  },
+  {
+    "name": "Holo",
+    "description": "Open a pack of 5 cards, each a prompt such as a country in Europe, with 45 seconds per card. Every answer you type lands in a rarity tier by how obscure it is, from Common for 5 points up to Legendary for 120. Each answer must come from a rarer tier than the one before, and every step up raises the card's multiplier. Bank the card at any time to keep its points, but an answer that is not rarer busts it to 0. Wrong answers cost nothing, and when time runs out the card banks itself.",
+    "url": "https://holodrop.app",
+    "category": "Trivia"
+  },
+  {
+    "name": "Daily Reaction Test",
+    "description": "Play 5 short stages in about 90 seconds for a score out of 500. Every day opens with a reaction test, where you click the moment a red panel turns green, and an aim test, followed by 3 visual and memory tests that change each day, such as guessing an angle, cutting a shape into 2 equal halves or remembering a number.",
+    "url": "https://www.reactiontestonline.com/daily",
+    "category": "Visual"
+  },
+  {
+    "name": "OpenGuessr",
+    "description": "Look around a Street View location and drop a pin on the world map where you think it is. You get 1 location and 120 seconds, and your pin scores up to 5,000 points the closer it lands. You need a free account to play.",
+    "url": "https://openguessr.com/competitions",
+    "category": "Geography"
+  },
+  {
+    "name": "BibleGamesHub Daily Bible Challenge",
+    "description": "Answer 5 multiple-choice questions on mixed Bible topics, such as the order of its books, picking 1 of 4 options each time. At the end every answer is shown with its Scripture source.",
+    "url": "https://biblegameshub.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "Beat Me at Boggle",
+    "description": "Find as many words as you can in 3 minutes on a 4x4 grid of letters, linking letters that touch across, down or diagonally and using each tile once per word. Longer words score more, and every word the maker missed on the same board earns a bonus point. The goal is to beat the score the maker set.",
+    "url": "https://beatmeatboggle.com",
+    "category": "Words"
+  },
+  {
+    "name": "Flaggle",
+    "description": "A flag is shown in full and you name its country or territory in 6 tries. Each wrong guess shows whether it is on the right continent, an arrow pointing toward the answer and a percentage for how close it is.",
+    "url": "https://flaggle.app",
+    "category": "Geography"
+  },
+  {
+    "name": "Picobble",
+    "description": "Fill every cell of an oddly shaped grid with letters so that each run across and each run down spells a valid word. Every letter has a point value and a word scores the sum of its letters, so rare letters pay more. Each puzzle adds modifiers that change the rules or what certain squares do, such as linked cells or no repeated letters within a word. Aim for the medal marks, up to a hidden Diamond above Platinum.",
+    "url": "https://picobble.com",
+    "category": "Words"
+  },
+  {
     "name": "The Limit Exists",
     "description": "Each of 3 rounds sets a limit, such as 10, and deals 8 to 15 cards that each name something with a number, such as months starting with J. The numbers stay hidden, so you have to know or estimate them. Tap the cards you think add up to the limit, then lock in before the clock runs out, 90 seconds for the Easy and Medium rounds and 2 minutes for Hard. Hitting the limit exactly scores 1,000 points, every quarter of the limit you fall short halves your points, and going over scores 0.",
     "url": "https://thelimitexists.io",
