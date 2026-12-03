@@ -1,5 +1,47 @@
 [
   {
+    "name": "9Daily",
+    "description": "Play 9 holes of golf on a top-down course, the same one for everyone. Tap where you want the ball to go and the club that reaches it is picked for you, then hold to fill the ring around the ball. Let go at the yellow mark to land on your spot or at the rim for full length, and any later the ball hooks or slices. Wind, trees, rough, bunkers and water shape every shot, while portals, sheep and ducks can rescue a stray ball. Putts are counted from where the ball stops: 1 inside the inner ring, 2 inside the outer ring, 3 anywhere else on the green.",
+    "url": "https://9daily.golf/?utm_source=dlesgg",
+    "category": "Sports"
+  },
+  {
+    "name": "World & Wit",
+    "description": "3 short games a day. In Groups, sort 16 words into 4 groups of 4 that share a hidden link, with 4 mistakes allowed. In Five, answer 5 multiple-choice questions that mix trivia and small logic puzzles, 1 pick each. In Timeline, put 4 historical moments in order from earliest to latest in 1 submission. Many puzzles have a Canadian angle.",
+    "url": "https://worldandwit.ca",
+    "category": "Trivia"
+  },
+  {
+    "name": "Atlas Daily",
+    "description": "Find 5 places, usually countries and sometimes landmarks, on an unlabelled 3D globe. Each place has up to 5 text clues, from hardest to easiest, and you can drop your pin after any of them. Fewer clues earn more points, and a pin outside the right place earns less the further away it lands. Rounds are worth 100 to 300 points, for 1,000 in total.",
+    "url": "https://atlasdaily.day",
+    "category": "Geography"
+  },
+  {
+    "name": "MultaVerba",
+    "description": "Find as many words as you can on a 5x5 letter board by joining neighbouring tiles horizontally, vertically or diagonally, using each tile once per word. Every letter carries a point value, and only dictionary base forms count, not inflected forms such as plurals. 4 daily games set different word lengths, from 3 to 12 letters in Classic to at least 5 in Hard. There is an English and a Danish edition.",
+    "url": "https://multaverba.com",
+    "category": "Words"
+  },
+  {
+    "name": "Cast Six",
+    "description": "Place 6 movies into 6 categories, such as With Keanu Reeves or Released in the 2010s, using each movie once. Many movies fit more than 1 category, but only 1 lineup puts every movie in a category it fits. You get 3 checks, and each shows which placements are correct, which movies belong elsewhere and which don't fit their category at all.",
+    "url": "https://www.castsix.com",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "WordTwiq",
+    "description": "Find 2 hidden 5-letter words that differ in exactly 1 letter, such as SHORE and SCORE. Each guess is checked against both words at once, and you get 7 guesses to solve both. Green means the letter is in that word in the right spot, coral means it is in that word in another spot, and grey means it is not in that word. Once 1 word is found, change its differing letter to reach the other.",
+    "url": "https://wordtwiq.dfrankiej.com",
+    "category": "Words"
+  },
+  {
+    "name": "Halfwits",
+    "description": "Guess a number for the day's statistic question, such as the length of the Great Wall of China in miles. Your guess is averaged with a teammate's, a friend or a random player, and that average is scored out of 100 by how close it lands to the answer. A perfect average scores 100, and the score falls away quickly the further off it is.",
+    "url": "https://halfwit.game",
+    "category": "Numbers and Logic"
+  },
+  {
     "name": "Starspell",
     "description": "Play 3 rounds of 30 seconds, each with a letter rule such as starts with PRE or contains ND, and type as many English words that fit as you can. Every word scores by how uncommon it is, from 10 points for an everyday word up to 100 for an exceptional one, and each round hides 1 chosen word worth 200. Every form of a word counts on its own, so play, plays and playing are 3 answers. Your total sets how far your spaceship flies.",
     "url": "https://starspell.io",
@@ -2590,12 +2632,6 @@
     "description": "Listen to a drum beat, then recreate its rhythm on a 16-step sequencer across 3 tracks — kick, snare, and hi-hat. You can replay the target only once per guess, so memorize it. After each submission, every cell is marked correct, misplaced, or absent, Wordle-style, until you reproduce the full pattern within 6 attempts.",
     "url": "https://beatdle.fun",
     "category": "Music"
-  },
-  {
-    "name": "BallotGuessr",
-    "description": "You get dropped into a Google Street View somewhere in the U.S. and read the surroundings — architecture, businesses, signs, landscape — for political clues. Drag a slider between a strong Democratic and a strong Republican lean to predict how that county voted in the 2024 presidential election. The closer your guess, the more points you bank across 5 timed rounds.",
-    "url": "https://ballotguessr.com/daily",
-    "category": "Guessing"
   },
   {
     "name": "Prince Chazz",
