@@ -1,5 +1,47 @@
 [
   {
+    "name": "Oddments",
+    "description": "Explore a castle of 5 rooms, each with a category such as skateboarding tricks, and type as many answers that fit as you can in 60 seconds. Every right answer scores, from 1 point for a common one to 20 for the rarest, and earns extra seconds for that room, more for rarer answers. Wrong answers cost nothing, and one room counts double.",
+    "url": "https://oddments.cc",
+    "category": "Trivia"
+  },
+  {
+    "name": "GHAIPS the Clue",
+    "description": "Work out the hidden answer from up to 5 clues, going from hard to easy. After each clue, pick 1 of the 5 options shown or, if you think the answer is not among them, choose from a longer list that starts at 50 and shrinks with every clue. The options include the answer on only 1 of the 5 clues. A wrong pick or a pass reveals the next clue. The theme depends on the weekday: countries and cities, science and nature, people, history, entertainment, sport, or strange facts about everyday things.",
+    "url": "https://ghaips.com/clue/",
+    "category": "Trivia"
+  },
+  {
+    "name": "Eyeshot",
+    "description": "Take 5 quick tests of your eye, with 1 try and 15 seconds for each. The tests change every day, such as cutting a shape in half, matching a color or predicting where a moving ball will end up. After each one, the exact answer appears next to yours, and the closer you were, the more you score, up to 100 points per test.",
+    "url": "https://eyeshot.app",
+    "category": "Visual"
+  },
+  {
+    "name": "Hexly",
+    "description": "Make empty hexes on a hex grid glow so that every numbered hex touches exactly as many glowing hexes as its number. Click an empty hex to light it and click again to turn it off, or hold it to mark it as one that stays dark. A number turns green when the right amount of glowing hexes touch it and yellow when too many do, and the board is solved when every number is green. Each puzzle has 1 solution that logic alone reaches, and 4 boards a day run from Mini to Large.",
+    "url": "https://hexlydaily.com/?utm_source=dles.gg&utm_medium=directory&utm_campaign=daily-puzzle-directories",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Flipside",
+    "description": "Find every matching pair of emoji tiles across 3 rounds, flipping 2 tiles at a time. A matching pair disappears and a wrong pair flips back. Easy has 12 tiles, all shown for 10 seconds before they turn face down. Medium has 16, shown 1 row at a time for 5 seconds each. Hard has 20 with no preview, and a miss only counts as a mistake if you had already seen the first tile's match. Each round allows 4 mistakes, and your score is your total time across the 3 rounds, lower being better.",
+    "url": "https://playflipside.io",
+    "category": "Visual"
+  },
+  {
+    "name": "Rarebait",
+    "description": "Answer 10 questions on the night's theme, such as something a dragon hoards, with 25 seconds each. Your answer is the bait, and the fewer players who give it, the rarer the fish that bites, from a minnow of about 1 lb for the most common answers to a mythic fish of up to 60 lb for one nobody else gave. When a fish bites, hold to reel it in and ease off before the needle reaches the red, or the line snaps and the fish gets away. Your score is the total weight you land, and the night's featured fish counts double.",
+    "url": "https://rarebait.io/?s=dles",
+    "category": "Trivia"
+  },
+  {
+    "name": "Mole Roguelike",
+    "description": "Whack moles on a 4x4 field, 1 move per turn. Each mole pops up with a few hearts of health and a countdown, and when its countdown runs out it hits you for 1 of your hearts. On your turn, whack 1 tile with your hammer or pick up a heart or a new hammer lying on the field. Before that you may slide 1 row or column, which wraps around the edge. Bombs on a countdown turn up too and their blast kills moles, while the monkeys that pop up must not be hit. Everyone plays the same run each day, scored by that day's rule, such as turns ended on 1 heart or moles killed by a blast, and won runs rank above the rest.",
+    "url": "https://mole.wawak.games",
+    "category": "Numbers and Logic"
+  },
+  {
     "name": "9Daily",
     "description": "Play 9 holes of golf on a top-down course, the same one for everyone. Tap where you want the ball to go and the club that reaches it is picked for you, then hold to fill the ring around the ball. Let go at the yellow mark to land on your spot or at the rim for full length, and any later the ball hooks or slices. Wind, trees, rough, bunkers and water shape every shot, while portals, sheep and ducks can rescue a stray ball. Putts are counted from where the ball stops: 1 inside the inner ring, 2 inside the outer ring, 3 anywhere else on the green.",
     "url": "https://9daily.golf/?utm_source=dlesgg",
