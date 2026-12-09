@@ -1,5 +1,35 @@
 [
   {
+    "name": "Rhyme and Reason",
+    "description": "Solve 7 clues, each answered by 2 words, like GOLD MEDAL for the top prize at the Olympics. The first word is one of the word tiles, and you type the second, which must also rhyme with another tile, such as PEDAL. Every word you type becomes a tile for later clues: 4 clues are open at the start, 2 more open once those are solved, then the last. Regular mode shuffles the clues and hides which can be solved yet.",
+    "url": "https://www.merriam-webster.com/games/rhyme-and-reason",
+    "category": "Words"
+  },
+  {
+    "name": "Number Waffle",
+    "description": "Swap pairs of digits on a 7x7 grid until each of its 4 full rows and 4 full columns holds 1 to 7 exactly once. Circles in the gaps give the sum of the cells their arrows point to, and a digit turns green once it is in its right place. You have 20 swaps, and each one left over earns a star.",
+    "url": "https://wafflegame.net/numberwaffle",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Frogscotch",
+    "description": "Point every frog on the grid up, down, left or right, then press Hop. The frogs all hop together, 1 square at a time, until the hop limit runs out, and frogs that land on the same square vanish. Clear the whole board. Frogs bounce back off walls and obstacles, arrow tiles turn them, and fat toads need 2 hits.",
+    "url": "https://frognoggin.com/games/frogscotch/today/",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Badly Drawn",
+    "description": "A crude line drawing sits beside an empty canvas. Copy it as closely as you can within 90 seconds, using a thin or thick pencil, an eraser and undo. The 2 pictures are then overlaid and your copy gets an accuracy score from 0 to 100%.",
+    "url": "https://badlydrawn.com",
+    "category": "Visual"
+  },
+  {
+    "name": "Daily Salami",
+    "description": "A hidden 3D object is cut by a flat plane, and all you see is the 2D slice it leaves. Slide the object through the cut to watch the slice change shape, then type what you think it is. You have 4 turns, and later turns give more control: tilting from turn 2, spinning from turn 3.",
+    "url": "https://dailysalami.com",
+    "category": "Visual"
+  },
+  {
     "name": "Topidoku",
     "description": "Fill a grid with the letters of a hidden word so that every row, column and marked region holds each letter exactly once, working from the letters already placed. Grids run from 4x4 to 9x9, with a word as long as the grid is wide. Finishing reveals the word, drawn from a topic you pick such as Films, Science or Sport, along with its definition. Hints fill in a letter but lower your score, which also depends on your time and mistakes.",
     "url": "https://topidoku.com",
@@ -12,7 +42,7 @@
     "category": "Movies and Series"
   },
   {
-    "name": "Ripple 2",
+    "name": "Play Ripple",
     "description": "Work out the hidden words on a pond of lily pads. Any 2 pads joined by a line make a familiar word or phrase, such as TREE and HOUSE or ICE and CREAM, and the hidden word can be either half. Every word you solve gives a free letter to each hidden word joined to it, so the order matters. The first word scores 100 points and each one after that scores 100 more than the last, up to 500. A hint halves the points for that word, and 3 wrong guesses end the game. A second puzzle uses only words of 5 or more letters.",
     "url": "https://playripple.io/?ref=dlesgg",
     "category": "Words"
@@ -312,9 +342,9 @@
     "category": "Geography"
   },
   {
-    "name": "Elomental",
+    "name": "Elodoku",
     "description": "Fill a 9x9 grid so every row, column and 3x3 box holds the digits 1 to 9 exactly once, starting from the digits already given. Everyone gets the same grid each day, and a calendar keeps the month's earlier grids to replay. Outside the daily, 1v1 races and ranked solo play move an Elo rating.",
-    "url": "https://elomental.online/daily",
+    "url": "https://elodoku.com/daily",
     "category": "Numbers and Logic"
   },
   {
