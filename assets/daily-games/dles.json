@@ -1,5 +1,41 @@
 [
   {
+    "name": "Topidoku",
+    "description": "Fill a grid with the letters of a hidden word so that every row, column and marked region holds each letter exactly once, working from the letters already placed. Grids run from 4x4 to 9x9, with a word as long as the grid is wide. Finishing reveals the word, drawn from a topic you pick such as Films, Science or Sport, along with its definition. Hints fill in a letter but lower your score, which also depends on your time and mistakes.",
+    "url": "https://topidoku.com",
+    "category": "Words"
+  },
+  {
+    "name": "Nobody Nose",
+    "description": "Name 5 actors whose photo sits behind a rising curtain, picking each from 4 names. Guess while only the mouth shows for 10 points, once the curtain rises to the nose for 6, or with the full face for 3. A wrong pick raises the curtain, and 3 misses lose that actor. Then pick what connects all 5, such as the films they starred in, from 4 options for up to 50 more points. Clues help but cost points.",
+    "url": "https://nobodynose.com",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Ripple 2",
+    "description": "Work out the hidden words on a pond of lily pads. Any 2 pads joined by a line make a familiar word or phrase, such as TREE and HOUSE or ICE and CREAM, and the hidden word can be either half. Every word you solve gives a free letter to each hidden word joined to it, so the order matters. The first word scores 100 points and each one after that scores 100 more than the last, up to 500. A hint halves the points for that word, and 3 wrong guesses end the game. A second puzzle uses only words of 5 or more letters.",
+    "url": "https://playripple.io/?ref=dlesgg",
+    "category": "Words"
+  },
+  {
+    "name": "CrossWired",
+    "description": "A 7x7 grid holds 3 rows and 3 columns of words, and the words in each line share a theme. Type the theme of all 6 lines, then work out the 5 hidden words in the squares where 2 lines cross, each of which fits both themes. A right answer earns 3 points on the first try, 2 after a miss and 1 with a hint. Your points and your time make up a score out of 1,000.",
+    "url": "https://playcrosswired.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "Cratele",
+    "description": "Dig through 5 crates of records, each with a prompt such as a classic rock band or a song with a color in the title. You have 30 seconds per crate to name songs or artists that fit, and only your best one counts. Each is priced by how much it is streamed, from $1 for a smash hit to $250 for something very few people play. Hints cost money, starting at $3. Finish with the most valuable haul you can.",
+    "url": "https://cratele.com",
+    "category": "Music"
+  },
+  {
+    "name": "Mathisthenics",
+    "description": "Solve a set of arithmetic problems as fast as you can, typing each answer to move on to the next. A wrong answer adds 2 seconds to your time, and you try again. There are 9 sets to choose from: 25 mixed problems, 50 easy ones, 10 hard ones, and 6 sets of 10 built around addition, subtraction, multiplication or division. 2 sliding puzzles, 3x3 and 4x4, have you put numbered tiles in order, with 2 seconds added for every move over the fewest possible.",
+    "url": "https://mathisthenics.com",
+    "category": "Numbers and Logic"
+  },
+  {
     "name": "Oddments",
     "description": "Explore a castle of 5 rooms, each with a category such as skateboarding tricks, and type as many answers that fit as you can in 60 seconds. Every right answer scores, from 1 point for a common one to 20 for the rarest, and earns extra seconds for that room, more for rarer answers. Wrong answers cost nothing, and one room counts double.",
     "url": "https://oddments.cc",
