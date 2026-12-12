@@ -1,5 +1,197 @@
 [
   {
+    "name": "Daily Lock · Synapse Dojo",
+    "description": "Work out a secret code of 3 or 4 digits from a set of clues. Each clue is a sample code with how many of its digits are in the secret code and whether they sit in the right or the wrong position, or that none of them are. Mark digits as ruled out or certain in your notes, then set the dials and press Unlock, with only a few tries to get it right.",
+    "url": "https://synapsedojo.com/daily",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Commutle",
+    "description": "Name 1 thing that fits each of 7 London prompts, with 25 seconds per prompt. Wrong guesses cost nothing, and the first correct answer counts. The less obvious your answer, the further your train travels along the day's Tube line, earning 1, 3, 5, 7 or 10 units of a 70-unit route, so 7 top-tier answers reach the end of the line.",
+    "url": "https://commutle.co.uk",
+    "category": "Trivia"
+  },
+  {
+    "name": "Pinsworth",
+    "description": "Pin a council area of England or Wales on the map that fits each of 5 facts from official figures, such as a council where over 25% of people are 65 or older. A council past the line scores, and the less obvious the pick, the more it earns: 10, 25 or 50 points by how close its figure sits to the line, and 100 for the round's hand-picked surprise answer. A council that misses scores 0, for a best possible 500.",
+    "url": "https://pinsworth.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Whereabouts",
+    "description": "Name the city where 4 events from history all happened. You start with 1 event and each miss reveals the next, with 5 guesses in all. Every wrong guess shows how far it is from the answer and an arrow pointing the way, and a blue postmark means it is in the right country. Skipping reveals the next event but uses up a guess.",
+    "url": "https://whenabouts.io/whereabouts",
+    "category": "History"
+  },
+  {
+    "name": "Outlier 2",
+    "description": "Make words of 4 letters or more from a 5x5 grid of 25 letters. Letters need not touch, but each can be used only as many times as it appears in the grid. You get 10 guesses, and each word scores up to 100 points by how rare it is, for a best possible 1,000.",
+    "url": "https://playoutlier.com",
+    "category": "Words"
+  },
+  {
+    "name": "4x6",
+    "description": "Unscramble 6 shelves of 4 cards so each color sits alone on its own shelf. You can only take the rightmost card of a shelf and place it next to a card of the same color or on an empty shelf. A staging shelf holds cards of 1 color at a time, and 3 one-use tools help: Scoop takes a shelf's leftmost card, Flip reverses a shelf, and Extra parks 1 card to place later. Each puzzle has a par for moves.",
+    "url": "https://www.hankgreen.com/4x6",
+    "category": "Colors"
+  },
+  {
+    "name": "Alamilyon",
+    "description": "Name 1 thing that fits each of 7 Philippine-themed prompts, with 25 seconds per prompt. Answers count in English or Tagalog, and small typos are forgiven. Wrong answers cost nothing, so keep trying until time runs out. A correct answer sinks you deeper the fewer players gave it, up to 100 points or 1,000 m for the rarest, and since the counts come from players, an answer's points can shift as more people play.",
+    "url": "https://alamilyon.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "3Fall",
+    "description": "Solve 3 columns of 3 clue words. For each column, find the 1 word that joins all 3 clues by going before or after them, such as BALL for foot, basket and room. Then find the final word that joins your 3 answers. Hints show the letter count, a letter, or whether the word goes before or after, or reveal it, and each hint costs some of your 5 stars.",
+    "url": "https://3fallpuzzle.com",
+    "category": "Words"
+  },
+  {
+    "name": "Phrazle",
+    "description": "Guess the hidden phrase in 6 attempts, entering valid words that fill every space. Green marks a letter in the right spot, orange a letter in that word but the wrong spot, purple a letter that belongs to another word of the phrase, and grey a letter not in the phrase at all. A hint is there if you get stuck.",
+    "url": "https://solitaired.com/phrazle",
+    "category": "Words"
+  },
+  {
+    "name": "Outshot",
+    "description": "Play 3 rounds of trivia, the same for everyone. Round 1 asks 10 number questions in 1 minute, and closer, faster answers score more. Round 2 gives 60 seconds of questions to answer by typing, with typos forgiven. Round 3 gives 30 seconds to fire off as many answers as you can, scoring 50 for a common answer, 100 for a medium one and 250 for a rare one, plus 100 when nobody else gave it.",
+    "url": "https://outshot.party",
+    "category": "Trivia"
+  },
+  {
+    "name": "Word Snake",
+    "description": "Find 10 hidden words, 1 at a time, on a 4x4 letter grid. Each word shows only its length with its first and last letters, plus a middle letter for words of 6 letters or more. Drag through adjacent letters to spell it. Every word has at least 4 letters, and 3 hints help when you get stuck.",
+    "url": "https://pzlgames.com/games/wordsnake",
+    "category": "Words"
+  },
+  {
+    "name": "Raptordle",
+    "description": "Guess the mystery Toronto Raptors player in 8 tries, from anyone who played at least 82 games for the team. Each guess shows that player's Raptors-only debut year, seasons, games, and points, rebounds and assists per game. Green marks an exact match, gold marks a close one, and arrows point toward the answer.",
+    "url": "https://www.purpledinos.ca/raptordle",
+    "category": "Sports"
+  },
+  {
+    "name": "Guess the spot",
+    "description": "Play 3 matches of 5 questions each, on football, Formula 1 and landmarks, where every answer is a real place. Drop a pin on the globe where you think it is. An exact pin scores 100 and points fall with distance, to 85 within 250 miles, 50 within 1,000 miles and 0 on the other side of the world, for a perfect 500 per match.",
+    "url": "https://www.spotguesser.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Hooked Daily",
+    "description": "Play 5 categories with 30 seconds each, typing every answer that fits. Each correct answer lands a fish, and the rarer the answer, the heavier the fish, from minnows up to 1 Kraken per category. The 5th category is a specialty round that counts double.",
+    "url": "https://hookeddailygame.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "Mini 5x5",
+    "description": "Fill a 5x5 crossword grid from its across and down clues. A timer runs while you solve, and check and reveal tools help when you get stuck.",
+    "url": "https://ponderclub.co/mini-5x5",
+    "category": "Words"
+  },
+  {
+    "name": "Catago",
+    "description": "Each puzzle has 1 hidden category, revealed when you start. Fill a pyramid of 6 rows with words that fit it, 1 word per row, from 4 letters up to 9. You start with 30 seconds and each accepted word adds 30 more, and the game ends when the clock runs out. Every letter is worth 10 points, and uncommon words score double and rare words triple.",
+    "url": "https://catago.io",
+    "category": "Words"
+  },
+  {
+    "name": "Twiggit",
+    "description": "Work out the day's mystery, which can be a person, place, object, animal, food, character, event or idea, by asking up to 20 questions. Each question gets a short answer: yes, no, generally, sometimes, irrelevant, or too specific to answer. Guesses are free and don't use up questions, and 3 optional hints unlock after 5, 10 and 15 questions. Running out of questions leaves 1 final guess.",
+    "url": "https://twiggit.co.uk",
+    "category": "Guessing"
+  },
+  {
+    "name": "Odle",
+    "description": "Write a short poem about the day's topic, such as candles and lights, using only the letters found in that phrase. Every other letter is locked on the keyboard, while punctuation stays free. There is no score and no wrong answer, and the finished poem can be shared as text or an image.",
+    "url": "https://www.odle.app",
+    "category": "Words"
+  },
+  {
+    "name": "Horrordle",
+    "description": "Name the hidden horror figure in 6 tries, from 42 characters across films, books, games and web fiction. Each guess is compared on franchise, kind, abilities, method and medium: green means the same, yellow means at least 1 shared trait, and red means none.",
+    "url": "https://guesscabinet.com/games/horror",
+    "category": "Guessing"
+  },
+  {
+    "name": "Pantheondle",
+    "description": "Name the hidden mythological figure in 6 tries, from 200 gods, heroes and creatures across 8 traditions. Each guess is compared on tradition, kind, domains, symbols and gender: green means the same, yellow means some overlap, and red means none.",
+    "url": "https://guesscabinet.com/games/pantheondle",
+    "category": "Guessing"
+  },
+  {
+    "name": "Maskdle",
+    "description": "Name the hidden superhero or villain in 6 tries, from 132 characters. Each guess is compared on universe, origin, first appearance, team and power source: green is an exact match, yellow shares at least 1 team or power source, and red has no match. Arrows on the first appearance point to a later or earlier debut year.",
+    "url": "https://guesscabinet.com/games/superhero",
+    "category": "Guessing"
+  },
+  {
+    "name": "Clubello",
+    "description": "4 football puzzles share 1 score, and lower is better. In the first, put 6 players or clubs in order from 12 shown, such as a country's most-capped players, in 6 tries. A green pick is in the right place and locks, an orange pick belongs in the top 6 but somewhere else, and a grey pick can't fill any open place. Attendance asks for the crowd at 5 real matches and Goals for 5 goal totals, each scored at 2 points for every 1% you are off. Hangman asks for football names letter by letter, from written and picture clues such as a partly hidden club crest.",
+    "url": "https://playclubello.com/clubello",
+    "category": "Sports"
+  },
+  {
+    "name": "Heistle",
+    "description": "Crack a safe's code of 4 different digits in 4 tries. Intercepted cards each show a 4-digit number with how many of its digits are in the code and in the right spot, and how many are in the code but in a different spot, without saying which ones. Together the cards leave only 1 possible code. Each wrong try adds a card of its own. A clock runs from the start, and solving earns loot that unlocks backgrounds and music.",
+    "url": "https://heistle.com/?lang=en",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Pairs Well",
+    "description": "Turn over 2 face-down word cards at a time to find partners, things that go together, such as snorkels and goggles or a pinwheel and a breeze. Every card has exactly 1 partner. A matched pair stays face up with a caption saying why it fits, and a wrong pair turns back over. Later in the week some cards are decoys that nearly fit and get a Close! wiggle, but only a single pairing of the whole board works. There is no timer and no way to lose. Your score is the number of flips, measured against the board's par.",
+    "url": "https://playpairswell.com/play/?src=dlesgg",
+    "category": "Words"
+  },
+  {
+    "name": "LTTR",
+    "description": "Each puzzle gives consonants in a fixed order, such as F, R and M, and a clue for a word they can make. Add vowels in any gap before, between or after the consonants, with Y always counting as a vowel, to spell the word the clue points to, so FARM, FIRM or FORM. Each solved word brings the next clue for the same consonants, until all are found. The word's length is a free hint. For coins, hints show where its vowels go, 1 vowel wherever it appears, or the whole word. Other words that fit the consonants earn bonus coins.",
+    "url": "https://lttr.game",
+    "category": "Words"
+  },
+  {
+    "name": "LEAST",
+    "description": "Lock in 3 words of 5 letters that follow the day's rule, such as every word must contain R. The fewer other players who chose the same words, the better. Your rarest word sets your rank in the whole field, ties go to your next-rarest word, and final ranks come in at midnight Eastern.",
+    "url": "https://westsidesignal.com/games/least",
+    "category": "Words"
+  },
+  {
+    "name": "Thread",
+    "description": "Guess a hidden 6-letter word, with no limit on tries. A guess never shows where a letter sits. Letters not in the word are greyed out on the keyboard, and the ones that are show up in the order the hidden word has them, repeats included, joined by arrows. The arrows from every guess build up into a single chain of the word's letter order. Your guess count is compared with the day's benchmark.",
+    "url": "https://liminawordgame.com/thread",
+    "category": "Words"
+  },
+  {
+    "name": "Crossonym",
+    "description": "A word runs down the board, and synonyms of it cross its letters. That word's letters are already filled in wherever they appear. Guess letters one at a time: each fills every spot where it appears across all the synonyms at once, and a letter that appears in none costs a mistake. Reveal every synonym before 3 mistakes. Each puzzle comes in standard and hard.",
+    "url": "https://crossonym.com",
+    "category": "Words"
+  },
+  {
+    "name": "NookGrid",
+    "description": "Arrange 9 spots of a neighborhood, such as a bakery, a park and a pond, on a 3×3 grid so that every clue holds. Clues place spots relative to each other: directly left of another, above it in the same column, in the same row, or touching sides. Drag or tap pieces into place, with undo and hints.",
+    "url": "https://nookgrid.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Bookends",
+    "description": "Each puzzle gives a first letter and a last letter. Find the longest word you can that starts and ends with them, scored by length, and the shortest, scored by brevity. A bonus round asks for a word from each of 3 categories, such as an animal or a flower, and only your best one counts.",
+    "url": "https://bookendsdaily.com",
+    "category": "Words"
+  },
+  {
+    "name": "Elided",
+    "description": "16 letters sit in a fixed row. Tap letters from left to right, skipping any you like, to spell the longest word hidden in them, on 3 boards with 4 guesses each. Any other word still counts as a guess and marks every tile it used as in or out of the longest word. Fewer guesses earn more stars. Hunt and Sprint modes ask for as many words as you can find, untimed or against the clock.",
+    "url": "https://elided.app",
+    "category": "Words"
+  },
+  {
+    "name": "Nonograms.games",
+    "description": "Fill in squares on a grid so that each row and column matches its number clues, which give the lengths of its runs of filled squares in order. Mark squares you know are empty, and the solved grid reveals a picture. Hints are available, and there are no lives to lose.",
+    "url": "https://nonograms.games",
+    "category": "Numbers and Logic"
+  },
+  {
     "name": "Rhyme and Reason",
     "description": "Solve 7 clues, each answered by 2 words, like GOLD MEDAL for the top prize at the Olympics. The first word is one of the word tiles, and you type the second, which must also rhyme with another tile, such as PEDAL. Every word you type becomes a tile for later clues: 4 clues are open at the start, 2 more open once those are solved, then the last. Regular mode shuffles the clues and hides which can be solved yet.",
     "url": "https://www.merriam-webster.com/games/rhyme-and-reason",
