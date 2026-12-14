@@ -1,5 +1,101 @@
 [
   {
+    "name": "Minecraft Wordle",
+    "description": "Find the hidden Minecraft crafting recipe in 6 guesses. Lay materials from a tray of 8 to 10, which mixes the recipe's materials with decoys, on a 3x3 crafting grid, and only a layout that crafts a real item counts as a guess. Each filled cell then turns green for the right material in the right cell, yellow for a material that is in the recipe but elsewhere, or grey for one that is not in it. Clues open as you miss: the kind of item after 2, one material and how many cells it fills after 3, the recipe's size after 4 and its name after 5.",
+    "url": "https://digstreak.com/minecraft-wordle",
+    "category": "Video Games"
+  },
+  {
+    "name": "Ma7zooz Word of the Day",
+    "description": "Guess a 5-letter Arabic word in 6 tries, typing on the on-screen Arabic keyboard or your own. After each guess every letter is marked as right and in the right place, in the word but in another place, or not in the word at all.",
+    "url": "https://ma7zooz.com/word.html",
+    "category": "Words"
+  },
+  {
+    "name": "Dozenal",
+    "description": "Join numbered tiles on a grid into chains that each make 12, using every tile. Drag from tile to tile, and the gap between 2 tiles sets the operation: touching tiles add, tiles 1 space apart subtract and tiles 2 spaces apart multiply. A chain can mix 2 operations only once, and mixing ends it. 3 puzzles a day, easy, medium and hard.",
+    "url": "https://dozenal.game",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "GregSweeper",
+    "description": "Reveal every safe cell on a board hiding mines, where each number counts the mines touching that cell. Every board is checked by a solver so it can be cleared without guessing from a marked start square. About half the days use other shapes than squares, such as hexagons, kites or 3D cubes, and some add modifiers such as walls the count does not cross or liar cells whose number is off by 1. Hitting a mine adds a time penalty instead of ending the game.",
+    "url": "https://gregsweeper.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "SpellSweep",
+    "description": "Cover all 25 tiles of a 5x5 letter grid using as few words as you can. Spell each word through touching tiles, across, up, down or diagonally. Words may overlap, and the center tile is a wildcard that can be a different letter in each word. A par and a perfect count show how few words the board needs.",
+    "url": "https://www.randomlittlepuzzles.com/spell-sweep",
+    "category": "Words"
+  },
+  {
+    "name": "One Step Late",
+    "description": "Move 1 square at a time on a grid of walls and holes while your shadow repeats the move you made the turn before. You never step into a hole, but your shadow walks straight in, and a move that drops it is taken back but still counts. Get yourself onto the sun and your shadow onto the moon at the same moment, within par. 3 boards a day, easy, medium and hard.",
+    "url": "https://arkai.win/games/one-step-late",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "ITS PRICE",
+    "description": "Guess the price of a real home item in US dollars from its photo and name, in 5 tries. After each guess, an arrow says whether the price is higher or lower and an emoji says how close you are, from freezing cold to burning hot. Land within 5% of the real price to win. Endless mode then serves random luxury fashion, art, luxury homes and watches to price.",
+    "url": "https://itsprice.fun",
+    "category": "Guessing"
+  },
+  {
+    "name": "WordAddle",
+    "description": "A square ring of 8 letter spaces makes 4 lines of 3, with some letters given. Fill the blanks so every line spells a real 3-letter word and its letters add up to the target beside it, counting A as 1, B as 2 and so on up to Z as 26. 3 boards a day, one at your own pace, one against the clock and one with a limited number of shots.",
+    "url": "https://wordaddle.com",
+    "category": "Words"
+  },
+  {
+    "name": "Fissle",
+    "description": "16 letters on a 4x4 grid hide words, usually 4 words of 4 letters, that use every tile. Trace a word through touching letters, diagonals included. Each valid word burns 1 fuel cell, and you get 4 more cells than there are hidden words. Tiles it used that belong to a hidden word turn green for the right letter in the right slot, or yellow for the right letter in the wrong slot. Find every hidden word to clear the grid before the fuel runs out, with stars for each cell left over.",
+    "url": "https://grid-flux.com",
+    "category": "Words"
+  },
+  {
+    "name": "ClueRoll",
+    "description": "Solve a word clue, such as an analogy, to find a short answer, then roll lettered cubes across a board until their top faces spell it in the answer slots. Pick a cube and an entrance, then roll it 1 square at a time, and every roll turns a different face up. A correct letter in its slot turns green and locks. Word hints and cube hints are on hand, and each solved puzzle earns fragments toward a weekly phrase.",
+    "url": "https://clueroll.com",
+    "category": "Words"
+  },
+  {
+    "name": "Ticktile",
+    "description": "Make words from a 3x3 grid of letters in 60 seconds. Tap any tiles, touching or not, using each tile once per word, and submit words of at least 3 letters. The tiles you used get new letters, and the same word can score again. A 3-letter word scores 10, each extra letter adds 5, and rare letters add a bonus, 2 for F, J, K, V and W and 3 for Q, X and Z. Everyone plays the same board, and finishing it unlocks unlimited random boards.",
+    "url": "https://hilli.games/play/ticktile",
+    "category": "Words"
+  },
+  {
+    "name": "Threezy",
+    "description": "Find sets of 3 cards on a board of 9. Each card has a shape, a colour and a fill, and 3 cards make a set when each of those features is all the same or all different across them. Found cards are replaced and there is always a set on the board. You have 2 minutes to find as many as you can, and a hint shows 1 set at the cost of 5 seconds.",
+    "url": "https://threezy.net",
+    "category": "Tabletop Games"
+  },
+  {
+    "name": "Rowla",
+    "description": "Slide whole rows and columns of a 5x5 letter grid to line up 5-letter words across or down. Every letter has a hidden colour, and each scan colours the letters of every word on the board. The 5 colour guides beside the grid give the target order, and a word whose letters run in that order wins. After the win you can hunt for the password: the letters it shares with your scanned words shimmer, and you must spell it from them with no colours to help. Slides, scans and time are counted.",
+    "url": "https://rowla.app",
+    "category": "Words"
+  },
+  {
+    "name": "Omeletter",
+    "description": "4 clued word chains, picked from 9 kinds. Each answer takes the letters of the answer next to it, adds or removes 1 letter and rearranges the rest. Depending on the kind, the answers grow to a peak and shrink back, alternate 1 letter longer and 1 shorter, all hold the same 3 letters, or drop letters that spell a hidden word. Fork splits the chain into 2 arms that meet again, Lattice sets the answers in a grid where each is 1 step from its neighbours, and Scratch gives only the first and last words, with no clues. Double Yolk changes 1 letter per step and keeps the rest in place.",
+    "url": "https://omeletter.app",
+    "category": "Words"
+  },
+  {
+    "name": "The Register",
+    "description": "Guess a mystery city anywhere in the world from a convenience store receipt, every price converted to US dollars, and 1 line from the local paper. You have 6 tries. Each miss shows how far your guess is from the city and rates it from Burning to Freezing, and every 2 misses swap the receipt for a bigger one, first lunch, then dinner with a drink.",
+    "url": "https://playtheregister.github.io",
+    "category": "Geography"
+  },
+  {
+    "name": "LOLDoku",
+    "description": "5 League of Legends champion puzzles. Grid: name a champion for each square of a 3x3 board that fits both its row and its column label, such as a region and a release year, using each champion once, with 3 wrong guesses allowed. Attributes turns it around: the board is already filled with champions, and you drag the 6 row and column labels into place from a bank. Classic: guess a mystery champion, each guess comparing region, position, class and more, green for an exact match, gold for a partial one and red for none, with arrows toward higher or lower numbers. Silhouette: name a champion from a blacked-out outline that zooms out after each miss. Connections: sort 16 champions into 4 groups of 4 by one theme, with 4 mistakes allowed.",
+    "url": "https://www.loldoku.gg",
+    "category": "Video Games"
+  },
+  {
     "name": "Daily Lock · Synapse Dojo",
     "description": "Work out a secret code of 3 or 4 digits from a set of clues. Each clue is a sample code with how many of its digits are in the secret code and whether they sit in the right or the wrong position, or that none of them are. Mark digits as ruled out or certain in your notes, then set the dials and press Unlock, with only a few tries to get it right.",
     "url": "https://synapsedojo.com/daily",
@@ -64,12 +160,6 @@
     "description": "Find 10 hidden words, 1 at a time, on a 4x4 letter grid. Each word shows only its length with its first and last letters, plus a middle letter for words of 6 letters or more. Drag through adjacent letters to spell it. Every word has at least 4 letters, and 3 hints help when you get stuck.",
     "url": "https://pzlgames.com/games/wordsnake",
     "category": "Words"
-  },
-  {
-    "name": "Raptordle",
-    "description": "Guess the mystery Toronto Raptors player in 8 tries, from anyone who played at least 82 games for the team. Each guess shows that player's Raptors-only debut year, seasons, games, and points, rebounds and assists per game. Green marks an exact match, gold marks a close one, and arrows point toward the answer.",
-    "url": "https://www.purpledinos.ca/raptordle",
-    "category": "Sports"
   },
   {
     "name": "Guess the spot",
@@ -1462,12 +1552,6 @@
     "description": "Read a short blind item about a real, widely reported incident with the celebrity's name blacked out, and name who it is. You have 3 strikes, and every wrong guess reveals a free clue. Up to 2 optional clues can be unlocked at any time, but they show on your share. Hard mode allows 2 strikes and no optional clues, and an extra Night Edition case plays by those rules.",
     "url": "https://playallegedly.com",
     "category": "Trivia"
-  },
-  {
-    "name": "WordSQD",
-    "description": "Each round shows 3 letters. Type a real word that contains them in that order, with any other letters before, between or after them, before the round timer runs out. Longer words and faster answers score more, a word that doesn't start with the first letter earns a bonus, and consecutive correct answers build a combo that a miss, timeout or skip resets. Everyone plays the same rounds and difficulty for the day.",
-    "url": "https://wordsqd.com",
-    "category": "Words"
   },
   {
     "name": "Size It Up - Pop Culture",
@@ -2928,12 +3012,6 @@
     "category": "Geography"
   },
   {
-    "name": "Beatdle",
-    "description": "Listen to a drum beat, then recreate its rhythm on a 16-step sequencer across 3 tracks — kick, snare, and hi-hat. You can replay the target only once per guess, so memorize it. After each submission, every cell is marked correct, misplaced, or absent, Wordle-style, until you reproduce the full pattern within 6 attempts.",
-    "url": "https://beatdle.fun",
-    "category": "Music"
-  },
-  {
     "name": "Prince Chazz",
     "description": "You control a crowned piece that moves like a chess queen, any distance in a straight line or diagonal. Land on an enemy to capture it for a point, but each capture spawns 2 more, and every enemy moves like a chess piece (rook, knight, bishop) that hunts you after your turn. Rocks block your path, and a single enemy landing on you ends the run. Plan your moves and chain captures to push your score as high as you can.",
     "url": "https://princechazz.com",
@@ -3354,12 +3432,6 @@
     "category": "Misc"
   },
   {
-    "name": "Word Bunny",
-    "description": "Transform a starting word into a target word by dragging letters from the keyboard to swap, add, or remove one letter at a time. Every step must form a valid word, no word can be reused, and the goal is to reach the target in as few moves as possible (try to beat par).",
-    "url": "https://www.wordbunny.app",
-    "category": "Words"
-  },
-  {
     "name": "Coil",
     "description": "Build a chain of words starting from a seed word. Your first word must share at least 1 letter with the seed; each next word must share 1 more distinct letter than the last (2, then 3, and so on — repeats within a word don't count). Hit a chain of 6 to clear the puzzle; longer chains earn bonus tiers. Every turn is timed and everyone gets the same seed.",
     "url": "https://www.play-coil.com",
@@ -3429,12 +3501,6 @@
     "name": "recall.",
     "description": "Memorize a set of words for a short window, then type them back from memory once they are hidden. Scoring rewards accuracy, correct word order and speed. The daily challenge fixes the mode and difficulty for everyone, and free play adds sentences, paragraphs, tongue twisters, numbers and modifiers such as reverse, blind and flash.",
     "url": "https://www.recall-gg.com/",
-    "category": "Words"
-  },
-  {
-    "name": "Dicelex",
-    "description": "Dicelex is a free daily word puzzle played on a 3D board of 16 rotating Boggle-style letter cubes. Press and hold a cube to start a word, drag across adjacent cubes (diagonals allowed) and release to submit. Valid dictionary words clear the chained cubes, and you can rotate a cube sideways to bring a different letter to the top. Clear all 16 cubes in 3 valid words or fewer to win, with a fresh puzzle published every day.",
-    "url": "https://www.dicelex.app/",
     "category": "Words"
   },
   {
@@ -4562,7 +4628,7 @@
   {
     "name": "nibble.games - Swapple",
     "description": "Swap letters on a 5x5 grid until the words read correctly both across and down. Green letters are in the right place and yellow letters belong in the same row or column. Finish in as few swaps as possible.",
-    "url": "https://nibble.games/swapple/swapple-easy.html",
+    "url": "https://swapple.gg",
     "category": "Words"
   },
   {
@@ -7276,12 +7342,6 @@
     "description": "Identify the daily video game from a heavily pixelated piece of its artwork. The image sharpens with each wrong guess, and you have 6 lives.",
     "url": "https://www.gamedle.wtf/artwork",
     "category": "Visual"
-  },
-  {
-    "name": "Fusele",
-    "description": "A Wordle variant where every row adds a different twist to how you guess the hidden word. Green means a letter is in the right spot, yellow means it's elsewhere, and each row's icon reveals its special rule.",
-    "url": "https://fusele.netlify.app/?daily",
-    "category": "Words"
   },
   {
     "name": "Football Wordle",
