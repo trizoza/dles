@@ -1,12 +1,282 @@
 [
   {
+    "name": "Spellion",
+    "description": "Make 1 word of at least 4 letters from each of 5 letter racks, using each tile once. Every word becomes a chapter of your book, and the rarer the word, the longer the chapter, from 20 to 100 pages. Each rack also has a bonus request, such as a word that starts with M, worth 20 extra pages. You get 1 word per rack, and after it you see a few stronger words you could have made, with their meanings. Your 5 words then inspire the title and blurb of a book you keep on your shelf. Write the longest book you can.",
+    "url": "https://spellion.org",
+    "category": "Words"
+  },
+  {
+    "name": "RANKD",
+    "description": "Drag 5 answers into order by a real statistic, such as countries by the share of their electricity made by hydropower, then lock in once. Each answer earns points for how close it lands to its true place, up to 50 points a question. After every question you see the real numbers and their source. There are 5 questions, for a top score of 250.",
+    "url": "https://playrankd.today",
+    "category": "Trivia"
+  },
+  {
+    "name": "Quintellect",
+    "description": "Drag 5 items into order by the round's measure, such as activities by calories burned, then lock in once. An item in the right spot scores 15, an item 1 spot off scores 10, and neighbors placed in the right sequence earn a run bonus. There are 5 rounds in different categories, with points doubled in rounds 2 to 4 and tripled in round 5, for a perfect score of 1,000.",
+    "url": "https://quint.games",
+    "category": "Trivia"
+  },
+  {
+    "name": "reword",
+    "description": "You get 1 real word and rearrange all of its letters into a different real word as fast as you can, the way LISTEN becomes SILENT. Some words have more than 1 accepted answer. The words grow from 5 letters on Monday to 9 on Friday, and weekends can bring any length in between. 3 hints each reveal a letter, and only the first is free.",
+    "url": "https://www.reword.now",
+    "category": "Words"
+  },
+  {
+    "name": "Wordaround - Daily Word Puzzle",
+    "description": "2 letters are locked into fixed tiles of a word, such as the last 2 of a 6-letter word. Fill the open tiles around them to make as many valid words as you can in 4 minutes. Harder puzzles pay more per word, and each different J, K, Q, X or Z in a word adds 3 points. When time runs out you see every possible word, with the ones you found marked.",
+    "url": "https://wordaround.app",
+    "category": "Words"
+  },
+  {
+    "name": "Jetish",
+    "description": "Play 7 rounds, each a category and a target number, such as a mountain with a summit closest to 6,200 m. Within 30 seconds, name the thing in that category whose real value is closest to the target. Answers the game doesn't know or that are off-category don't use up the round, and the closer your locked-in answer, the higher your plane climbs.",
+    "url": "https://jetish.com/play",
+    "category": "Trivia"
+  },
+  {
+    "name": "Trackle",
+    "description": "Pick a city's transit map, from 52 systems such as the London Tube, and find 5 stations on it. Each round names a station and gives you 40 seconds to click where it is on the unlabeled map. The closer your click, the more points, with 100 only for the exact station.",
+    "url": "https://www.trackle-game.org",
+    "category": "Transport"
+  },
+  {
+    "name": "Eraly",
+    "description": "Guess the year of 7 moments from history, such as a battle, an invention or a famous first, with 25 seconds each. Each guess scores in 1 of 6 bands, from 100 for the exact year down to 0 for no answer, and older moments leave more room for error. After every answer you see the real year and a short fact.",
+    "url": "https://eraly.io",
+    "category": "History"
+  },
+  {
+    "name": "QB Dimes",
+    "description": "Play quarterback on the same 5 plays as everyone else. Read the defense, snap the ball, then tap the open receiver as he makes his cut and choose a bullet or a lob before the rush gets to you. Each play scores up to 200 for the right read, the timing, the throw and the first down. A second game, Keys, has 8 option and RPO reads where you give, keep or throw.",
+    "url": "https://qbdimes.io",
+    "category": "Sports"
+  },
+  {
+    "name": "Whoop! Whoop!",
+    "description": "Study 9 cards for 15, 10 or 5 seconds, your choice, before they turn face down. Over 3 rounds a die picks a trait, color, shape or number, and you flip pairs of cards that share it from memory. 2 misses end the round, and 1 Peek per game shows the cards again.",
+    "url": "https://whoop-whoop.com",
+    "category": "Visual"
+  },
+  {
+    "name": "CineLinkr",
+    "description": "Sort 16 movies into 4 hidden groups of 4 that share a connection. Select 4 and submit, with 4 mistakes allowed. Movie posters can be shown on the tiles, a freeform mode lets you color-code your guesses, and a category or pair hint costs 1 life.",
+    "url": "https://cinelinkr.com",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Twin Pics",
+    "description": "Study the day's AI-made picture and describe it in a prompt of up to 100 characters, with optional cues for who, doing what, where, what it looks like and the art style. An AI turns your words into an image and scores, as a percentage, how closely it matches the original. You get 1 try.",
+    "url": "https://twinpics.ai",
+    "category": "Visual"
+  },
+  {
+    "name": "WORDONOMICS",
+    "description": "Find a 6-letter word on a $100 budget. Buy letters, each priced by how common it is, to reveal every copy of it in the word or rule it out, or pay more to reveal the first, last or a random letter. Guess at any time, but each wrong guess costs $10. Solve it with as much money left as you can.",
+    "url": "https://wordonomics.com",
+    "category": "Words"
+  },
+  {
+    "name": "Colour Match",
+    "description": "Recreate the day's color, shown on screen, by setting its red, green and blue values from 0 to 255 with sliders or by typing them. You get 1 attempt, and the smaller your total difference across the 3 channels, the better.",
+    "url": "https://bludle.com/colormatch",
+    "category": "Colors"
+  },
+  {
+    "name": "Dead Centre",
+    "description": "A target flashes on a blank board for 1.2 seconds, then disappears. Click where its center was. Over 8 rounds the target shrinks and the wait before you click grows, and you are scored on how far off you land.",
+    "url": "https://bludle.com/deadcentre",
+    "category": "Visual"
+  },
+  {
+    "name": "Second Sight",
+    "description": "Over 10 rounds, a color appears, then after a short pause a second one. Pick the 1 thing that changed: lighter or darker, more vivid or more muted, or a shift toward red, green, yellow or blue.",
+    "url": "https://bludle.com/secondsight",
+    "category": "Colors"
+  },
+  {
+    "name": "Codle",
+    "description": "Decode a 5-letter word shown in cipher. The day's rule is named, such as a shift, a mirror, a reversal or an alternating pattern, but its key is hidden. You get 5 attempts, and each one marks letters green if correct and in the right spot, amber if in the word but elsewhere, and grey if not in it. After 2 misses you can unlock the key for points.",
+    "url": "https://bludle.com/codle",
+    "category": "Words"
+  },
+  {
+    "name": "Daily Grapple",
+    "description": "Race to the flag across a course that is the same for everyone that day. Move with A and D, jump with Space, and hold the mouse button or S to hook onto anchor points and swing. Restart with R as often as you like to beat your best time, with bot racers running the course beside you.",
+    "url": "https://dailygrapple.io",
+    "category": "Misc"
+  },
+  {
+    "name": "Submarine Spotter",
+    "description": "Find 5 submarines hidden on an 8×8 grid, or 6 on Hard. Sonar stations count the subs in each of 8 compass directions out to the edge, and on Medium and Hard, buoys count the subs within 1, 2 and 3 cells. Subs never touch, not even at a corner. Mark each cell as a sub or open water, and every wrong mark counts as a mistake.",
+    "url": "https://puzzorium.com/submarine-spotter/?c=eu",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Yearmark Sports",
+    "description": "Play 9 holes, each a moment in sports history, and guess the year it happened, between 1880 and 2026. The closer the guess, the fewer strokes it takes, from a hole in one for the exact year to 8 strokes for 22 or more years off. Each hole is a par 3, 4 or 5, shown after you guess, and the goal is to finish under par.",
+    "url": "https://yearmark.io/sports",
+    "category": "Sports"
+  },
+  {
+    "name": "Yearmark",
+    "description": "Guess the year of 7 historical events from areas such as science, sports, politics and architecture, typing 1 year between 1700 and 2026 for each. Every year you are off adds 1 point, so 1997 for a 1995 event adds 2, and the lowest total wins.",
+    "url": "https://yearmark.io",
+    "category": "History"
+  },
+  {
+    "name": "Thin Air",
+    "description": "Answer 3 open questions, such as naming a Japanese food, with 30 seconds each. Wrong answers cost nothing, so keep typing until one is accepted. The fewer players who gave the same answer, the higher your balloon climbs.",
+    "url": "https://play.tiltyardgames.com/thinair",
+    "category": "Trivia"
+  },
+  {
+    "name": "Wordlock",
+    "description": "Guess a hidden 5-letter word in 6 tries. You start with 2 logic clues about it, such as the word contains an A, and each wrong guess unlocks 1 more. Every guess shows how many of its letters are in the right spot, how many are in the word at all, and which clues it breaks.",
+    "url": "https://playwordlock.com",
+    "category": "Words"
+  },
+  {
+    "name": "RIP & DIP 2037",
+    "description": "Trade 12 goods across 8 venues over 45 nights, starting with 2,000 cash and a 5,500 debt that keeps growing. Moving to another venue costs a night, and each venue has its own prices, rumours and risk of drones and patrols catching you. Buy when prices crash, sell into the spikes, pay off the lender and finish as rich as you can. Everyone plays the same city each day, with 1 run.",
+    "url": "https://play.broadside2037.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Tiershot",
+    "description": "Sort 10 items on the day's topic, such as brainrot memes or pizza toppings, into tiers from S for best to F for worst, predicting how other players will rank them rather than how you would. A tier can hold any number of items or stay empty. The closer your tiers come to the crowd's, the more points you earn.",
+    "url": "https://tiershot.com",
+    "category": "Guessing"
+  },
+  {
+    "name": "Danglet",
+    "description": "Guess a hidden word one letter at a time, with its category as the only hint. A letter in the word fills every spot where it appears, and a letter that isn't costs 1 of your 6 wrong guesses and adds to the hanging man. Finishing the day's word unlocks the one before it.",
+    "url": "https://danglet.com",
+    "category": "Words"
+  },
+  {
+    "name": "Midi Crossword",
+    "description": "Fill a 9x9 crossword from its across and down clues. Click a square and type, and click it again to switch between across and down. The daily grid gets harder from Monday to Sunday, and a separate Hard grid comes out every day too.",
+    "url": "https://midicrossword.com",
+    "category": "Words"
+  },
+  {
+    "name": "daycrumb",
+    "description": "3 short puzzles a day from a rotating set. Elbow Room comes every day: place 1 dot in every colored region, row and column, with no 2 dots touching, not even at a corner. The other 2 rotate between Before or After, putting 6 events in order from 1 given date in 5 tries, Rungs, turning the top word into the bottom one letter by letter, Crosswire, swapping 16 letters until 4 answers read correctly, and One More, picking answers that fit a question while a wrong pick loses that board's points.",
+    "url": "https://daycrumb.com",
+    "category": "Words"
+  },
+  {
+    "name": "Crossnum",
+    "description": "Fill the empty cells of a number grid so that every row and column is a correct equation, worked out with brackets and the usual order of operations. Cells take numbers from the range shown above the board, numbers you multiply or divide by can't exceed 12, and every step must give a whole number of 0 or more. Each puzzle has 1 solution reachable without guessing, easiest on Monday and hardest on Sunday.",
+    "url": "https://crossnum.com/crossnum",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Crystalogic",
+    "description": "Fill a 4x4 grid with each number from 1 to 10 once and mark the other 6 squares with an X. Every square shows 2 clues about its neighboring squares, diagonals included: the sum of the neighboring numbers and how many neighbors hold a number, with X squares counting toward neither. Easy, Medium and Expert maps come out every day, and solving earns gold to spend on hint tools.",
+    "url": "https://crystalogic.fun",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "FacetWord",
+    "description": "Find the one word that fits several different meanings. Meanings appear 1 at a time with 1 guess each, and a wrong guess or a skip reveals the next, so a word solved on its first meaning scores 100, on its second 75 and on its third 50. The 5 words of the day get harder as you go, and the last shows 4 clues at once, 3 pointing to the same word and 1 an impostor, to solve with 1 guess in 30 seconds or 3 guesses in 60.",
+    "url": "https://facetword.com",
+    "category": "Words"
+  },
+  {
+    "name": "Ma7zooz Daily Code",
+    "description": "Guess a secret code of 4 different digits in 6 tries, on a page in Arabic. After each guess, green marks a digit that is in the code and in the right position, yellow a digit that is in the code but in another position, and dark a digit that is not in the code at all.",
+    "url": "https://ma7zooz.com/g-daily-code",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Ballpark",
+    "description": "Answer 5 questions whose answers are numbers, such as how many years a cathedral took to build, by dragging 2 handles on a logarithmic slider to set a range. If the true value falls inside your range you score, and the narrower the range, the more points. A miss scores 0, and your calibration, the share of ranges that held the answer, is tracked over time.",
+    "url": "https://ballparkdaily.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Word Squash",
+    "description": "Uncover 5 hidden answers on the day's theme, such as things in the night sky, from tiles that each hold a word or part of one. Tiles arrive 1 at a time, with the next one previewed, and you place each on a 3x3 grid so that an answer's 3 tiles line up in a row, column or diagonal, forwards or backwards. A squasher descends faster as the game goes on and ends it when it lands, and moving or swapping a placed tile pushes it closer.",
+    "url": "https://wordsquash.com",
+    "category": "Words"
+  },
+  {
+    "name": "Pin Point",
+    "description": "Find a hidden 4-digit PIN in as few guesses as you can. After each guess you learn how many digits are correct, how many are too high and how many are too low, but not which ones. Tap any number on the keypad to color it while you work the PIN out.",
+    "url": "https://hereswhatyoudo.co.uk/games/pinpoint",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Dead Letters",
+    "description": "Make 5 words from the letters of a 10-letter word, scoring 1 point for every letter used. After each word its first letter is dead and can't be used in any later word. Words need at least 2 letters, the starting word itself doesn't count, and a word can be played again while its letters are still available. Retries are unlimited, and your best score is measured against the day's maximum and 3 rival scores.",
+    "url": "https://hereswhatyoudo.co.uk/games/deadletters",
+    "category": "Words"
+  },
+  {
+    "name": "Three Vowel Problem",
+    "description": "Type as many words as you can in 3 minutes whose vowels are exactly the 3 shown, in the same order, with any consonants around them. Y counts as a consonant, rarer words score more, and each day gets 1 run, after an optional untimed practice word.",
+    "url": "https://3vowel.com",
+    "category": "Words"
+  },
+  {
+    "name": "Overwatchdle",
+    "description": "Name the hidden Overwatch hero, with each guess compared to the answer on gender, role, species, origin, affiliation, health and release year. A quote clue unlocks after 4 tries, an ability after 8 and a silhouette after 12. 4 more modes ask you to name a hero from a quote, an ability, a set of emojis or a pixelated portrait.",
+    "url": "https://www.overwatchdle.net",
+    "category": "Video Games"
+  },
+  {
+    "name": "Last Word",
+    "description": "Start from a 4-letter word and build words of 5, 6 and 7 letters, each using every letter of the word before plus 1 more, in any order. Submit works once, and you win if all 3 are real words. Dreamland is a run where no shorter word appears letter for letter inside a longer one.",
+    "url": "https://hereswhatyoudo.co.uk/games/thelastword",
+    "category": "Words"
+  },
+  {
+    "name": "Apss Rowd",
+    "description": "Crack a 4-letter password that is an anagram of a real word but not a word itself. Every guess must also be an anagram of a real word and not a real word. After each guess, a letter turns green if it is right, blue if it is too early in the alphabet and orange if it is too late.",
+    "url": "https://hereswhatyoudo.co.uk/games/apssrowd",
+    "category": "Words"
+  },
+  {
+    "name": "From Aahs to Zzzs",
+    "description": "Find a mystery 4-letter word that sits alphabetically between AAHS and ZZZS. Each wrong guess replaces the boundary word on its side, so the range keeps narrowing until you land on the answer, in as few guesses as you can.",
+    "url": "https://hereswhatyoudo.co.uk/games/fromaahstozzzs",
+    "category": "Words"
+  },
+  {
+    "name": "Daily Quiz",
+    "description": "A different quiz format every day, from more than 12 question styles such as Venn diagrams, middle letters and finding a letter that starts an answer in each of 3 categories. 1 correct answer wins, you have 3 lives, and finding every answer reaches Dreamland.",
+    "url": "https://hereswhatyoudo.co.uk/games/dailyquiz",
+    "category": "Trivia"
+  },
+  {
+    "name": "Periodic Times Table",
+    "description": "Find a mystery number between 1 and 14,043. After each guess, your distance from it is written in periodic table elements, each standing for its atomic number: 1 element when you are within 118, otherwise 2 multiplied together, with a third added or subtracted when needed. The distance does not say which side the answer is on.",
+    "url": "https://hereswhatyoudo.co.uk/games/periodictimestable",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Comparle",
+    "description": "Work out a word from another language that English has no single word for. 4 rounds ask which language it is from, what it literally says, where you would hear it and what it means. You answer by placing a dot on a radar of options, or between 2 of them for partial points. Then you can stake your score on typing its meaning: a hit doubles it, a miss halves it. English and Dutch editions have their own words.",
+    "url": "https://comparle.app",
+    "category": "Words"
+  },
+  {
+    "name": "Bable",
+    "description": "Decode 4 hidden 5-letter words written in symbols. Each symbol stands for the same letter everywhere on the board, and its number tells you which keyboard row that letter is on. Checking a word turns each letter green if it is right, orange if it is wrong but on the right row, and grey if the row is wrong too. Solve all 4 before your 9th wrong word. Expert mode drops the numbers and gives only row and column totals.",
+    "url": "https://bablegame.com",
+    "category": "Words"
+  },
+  {
     "name": "TimeTurtle",
     "description": "Guess the year of 5 moments in history, 2 easy, 1 medium and 2 hard. Drag a turtle along a timeline that runs from AD 1 to today, fine-tune with the minus and plus buttons, or type the year, then land. Each stop scores up to 100 points depending on how close you are, and the trip score is the average of the 5 times 10, out of 1,000, with 5 bonus points for every exact year. Each answer comes with a short fact.",
     "url": "https://timeturtle.org",
     "category": "History"
   },
   {
-    "name": "Ringd",
+    "name": "RINGD",
     "description": "A receipt lists 5 items and their total, all with real prices. Type a price for items 1 to 4, and item 5 costs whatever is left of the total, so it is only as good as your other guesses. Each item gets a stamp for how close it is, and you score out of 10,000, with an item's points halved when your guess is double or half its real price. You have 2 minutes. On Sundays all 5 items share a theme.",
     "url": "https://ringd.me",
     "category": "Guessing"
@@ -433,8 +703,8 @@
   },
   {
     "name": "Rarebait",
-    "description": "Answer 10 questions on the night's theme, such as something a dragon hoards, with 25 seconds each. Your answer is the bait, and the fewer players who give it, the rarer the fish that bites, from a minnow of about 1 lb for the most common answers to a mythic fish of up to 60 lb for one nobody else gave. When a fish bites, hold to reel it in and ease off before the needle reaches the red, or the line snaps and the fish gets away. Your score is the total weight you land, and the night's featured fish counts double.",
-    "url": "https://rarebait.io/?s=dles",
+    "description": "Answer 7 questions on the night's theme, such as something a dragon hoards, with 25 seconds each. Your answer is the bait, and the fewer players who give it, the rarer the fish that bites, from a minnow of about 1 lb for the most common answers to a mythic fish of up to 60 lb for one nobody else gave. When a fish bites, hold to reel it in and ease off before the needle reaches the red, or the line snaps and the fish gets away. Your score is the total weight you land, and the night's featured fish counts double.",
+    "url": "https://rarebait.io",
     "category": "Trivia"
   },
   {
