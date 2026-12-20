@@ -1,5 +1,29 @@
 [
   {
+    "name": "Daily Blocks",
+    "description": "Drag pieces onto an 8x8 board that starts with stone blocks already in place. Pieces never rotate, and filling a whole row or column clears it. You hold 3 pieces and get the next 3 once all are placed, in the same order for everyone, with the set after that shown in advance. Your score is the number of pieces you place before none in your hand fits. 2 attempts a day.",
+    "url": "https://playdailyblocks.com/play",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Kooword",
+    "description": "Fill a mini crossword that has no clues, only a theme line above the grid and a few letters already in place. Each word is checked as soon as you finish it. Green means a letter is in the right spot, yellow that it is in this word but in the wrong spot, blue that it belongs to another word, and grey that it is not needed anywhere. Tries are unlimited, but the fewer you use, the more of your 3 stars you keep. A letter that completes 2 crossing words solves both in a single try, and revealing a letter as a hint costs extra tries.",
+    "url": "https://www.kooword.com/",
+    "category": "Words"
+  },
+  {
+    "name": "BattleTap",
+    "description": "Spin a 3D globe and click where each of 3 historical battles was fought, going by its name, year and war. The closer your pin lands, the more points you score. Hints reveal the combatants or a landmark but cut your score by 15% or 50%, and the first battle comes with a free clue to its region.",
+    "url": "https://battletap.gg",
+    "category": "History"
+  },
+  {
+    "name": "Shapedle",
+    "description": "Turn a 3D shape built from cubes until its outline matches a target silhouette. There are 3 rounds, each with a different shape. Study the shape from every side for as long as you like, then the target appears and you have 30 seconds to line it up by dragging or with the keyboard, and lock it in. Each round scores how close your angle is to the answer: an exact match is 100%, 90° off is 50%. The final score is the average of the 3 rounds.",
+    "url": "https://www.shapedle.io",
+    "category": "Visual"
+  },
+  {
     "name": "Spellion",
     "description": "Make 1 word of at least 4 letters from each of 5 letter racks, using each tile once. Every word becomes a chapter of your book, and the rarer the word, the longer the chapter, from 20 to 100 pages. Each rack also has a bonus request, such as a word that starts with M, worth 20 extra pages. You get 1 word per rack, and after it you see a few stronger words you could have made, with their meanings. Your 5 words then inspire the title and blurb of a book you keep on your shelf. Write the longest book you can.",
     "url": "https://spellion.org",
