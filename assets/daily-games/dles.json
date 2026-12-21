@@ -1,5 +1,125 @@
 [
   {
+    "name": "Pyrithmetic",
+    "description": "Rearrange 7 numbers and 3 operators in a 3-level pyramid so that every number equals the calculation directly below it. Drag a number or an operator onto another to swap them. Each guess turns the correct links green, and you get 3 guesses. On some days, solving it unlocks a larger 4-level pyramid.",
+    "url": "https://www.pyralinks.com/puzzle/pyrithmetic",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Pyraphemes",
+    "description": "Rearrange 15 word fragments in a pyramid so that every fragment and the one directly below it join into a real word, such as en above act for enact. Drag one fragment onto another to swap them, and tap the line between 2 fragments to bind a pair you trust so they move together. Each guess turns the correct links green, and you get 4 guesses.",
+    "url": "https://www.pyralinks.com/puzzle/pyraphemes",
+    "category": "Words"
+  },
+  {
+    "name": "Pyragrams",
+    "description": "Rearrange 15 words in a pyramid so that every word and the one directly below it form a common 2-word phrase, such as card above game. Drag one word onto another to swap them, and tap the line between 2 words to bind a pair you trust so they move together. Each guess turns the correct links green, and you get 4 guesses.",
+    "url": "https://www.pyralinks.com/puzzle/pyragrams",
+    "category": "Words"
+  },
+  {
+    "name": "Rarelative",
+    "description": "Work out what 3 clues have in common, then type 1 more thing that fits. The rarer your answer, the more points it scores. You can reveal a 4th clue if you're stuck, but answering without it multiplies your points by 1.5. There are 5 rounds of 45 seconds each.",
+    "url": "https://guessdash.com/rarelative",
+    "category": "Trivia"
+  },
+  {
+    "name": "Color Mixing Game",
+    "description": "Match 3 target colors by mixing drops of paint from 9 tubes, with a budget of 4, 5 and 6 drops. A swatch shows the color of your mix as you add to it. Finishing a color locks it in, and your score out of 100 is the average match across the 3 colors. 31 practice levels can be played any time.",
+    "url": "https://colormixinggame.dev",
+    "category": "Colors"
+  },
+  {
+    "name": "Liarcade",
+    "description": "3 strange but true facts each have 1 word blanked out. Pick the real word from 6 options before the 25-second timer runs out, where the other 5 are bluffs written by other players. Then write your own bluffs for 3 facts and come back later to see how many players they fooled.",
+    "url": "https://liarcade.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "SixthWord",
+    "description": "Sort 6 words by whether they fit a secret rule about spelling, letters, meaning or a pattern. The word at the top always fits and is your first hint. After each try, the words you sorted correctly are saved in a word bank as fits or misfits, so you can work out what the fits share. Sort all 6 correctly in a single try to win. You get 5 tries.",
+    "url": "https://sixthword.com",
+    "category": "Words"
+  },
+  {
+    "name": "ZoomZoo",
+    "description": "Name the animal in a photo that starts zoomed in to 400%. You get 5 attempts, and each wrong guess zooms the photo out and unlocks a hint, such as the animal's class, habitat, diet or first letter. You can also take a hint early at the cost of 1 attempt.",
+    "url": "https://zoomzoo.org",
+    "category": "Nature"
+  },
+  {
+    "name": "Ump's Count",
+    "description": "Call 5 baseball pitches as a ball or a strike from behind the plate. Each pitch is shown once and you have 3 seconds to decide. It is a strike if any part of the ball touches the strike zone. A right call earns up to 10 points, more the faster you make it, for a maximum of 50.",
+    "url": "https://umpscount.com",
+    "category": "Sports"
+  },
+  {
+    "name": "Strands: Sports Edition",
+    "description": "Drag through adjacent letters in a 6x8 grid to find every word or phrase tied to a hidden sports theme, until the whole board is filled. 1 of them is the spangram, which describes the theme and touches 2 opposite sides of the board. Every 3 words you find outside the theme earn a hint that shows the letters of a theme word.",
+    "url": "https://www.nytimes.com/athletic/strands-sports-edition",
+    "category": "Sports"
+  },
+  {
+    "name": "Ordeno",
+    "description": "Drag items 1 by 1 into their place on a line ordered by the puzzle's rule, such as the number of locations in 2025. An item in the right place stays there and reveals its value, and one in the wrong place goes back for another try. Attempts are unlimited, and you win once every item is placed.",
+    "url": "https://ordeno.ws/en/daily",
+    "category": "Trivia"
+  },
+  {
+    "name": "NYT Connections: Soccer Edition",
+    "description": "16 soccer terms sit in a grid and hide 4 groups of 4 that share a thread. Select 4 and submit. You are allowed 4 mistakes before the puzzle closes.",
+    "url": "https://www.nytimes.com/athletic/connections-soccer-edition",
+    "category": "Sports"
+  },
+  {
+    "name": "Number Salad",
+    "description": "Trace a path through adjacent tiles, each holding an operation such as +50, ×2 or -6, so the running total lands on a target number. The total starts at 0 and the operations apply in the order you trace them. The dots under each of the 5 targets show how many tiles its path uses. Hit all 5 targets to solve the board, with a timer running.",
+    "url": "https://numbersalad.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Geographido",
+    "description": "18 short geography puzzles, plus 7 more to play any time. Some show a globe and ask which year its borders and cities come from, or which of 4 statistics resized the countries or raised the land. Others have you tap a globe where a named city lies or where a language is spoken, name a city from a satellite view that widens with every miss, or guess a country described 1 word at a time, up to 8 words. In the timed ones you name cities, to dig a channel from the sea or to collect population inside a circle. The rest include ordering 5 countries by a measure, sorting 16 words into 4 countries, resizing countries to scale, estimating distances and matching countries to lines on a chart.",
+    "url": "https://geographido.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Douzle",
+    "description": "Guess the Eurovision entry, with unlimited tries. Each guess is compared with the answer on country, year, language, placement and region. Green means a match, and yellow means close, such as the same region, within 5 years or a shared language, with arrows pointing toward the answer. The performer's first letter appears after 4 wrong guesses. A solve in 1 or 2 guesses earns 12 points, falling to 0 from the 12th. A second mode adds 4 or 5 emoji as clues, and a third asks you to sort 16 entries into 4 linked groups of 4 with 4 lives.",
+    "url": "https://douzle.org",
+    "category": "Music"
+  },
+  {
+    "name": "Borderline World",
+    "description": "Find 5 countries on a 3D globe, with 3 tries for each. The right country scores 1,000 points on the first try, 650 on the second and 350 on the third. A wrong tap names the country you hit and gives the distance and direction to the target.",
+    "url": "https://borderline.world",
+    "category": "Geography"
+  },
+  {
+    "name": "Unlike: Logic Puzzles",
+    "description": "Fill every cell of a 7x7 grid as either solid or outlined. A number in a cell counts how many of the cells directly above, below, left and right of it have the opposite style. Each grid has 1 solution and never needs a guess. An optional hard mode hides the feedback on the clues.",
+    "url": "https://playunlike.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Little Worlds",
+    "description": "2 deduction puzzles, each at 4 difficulty levels from Easy to Extreme. In the first, return lost items to their owners by working out who owns what from clues about color, material and mark. In the second, place pieces such as rock, kelp and shell on a small tide pool grid so that every clue holds, for example that 2 of them share a column or touch at a corner. Harder levels are worth more points, and each hint costs some. There is no timer.",
+    "url": "https://pfs-little-worlds.vercel.app",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Arrow Puzzle",
+    "description": "Clear a board of tangled, winding arrows by tapping them 1 at a time. An arrow leaves only if the straight line from its head to the edge of the board is clear, so the order matters. You have 1 life, and you win by clearing every arrow. 100 more levels with 3 lives each can be played any time.",
+    "url": "https://arrowpuzzle.app/daily",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "PixelLinkr",
+    "description": "Sort 16 video games into 4 hidden groups of 4 that share a connection. Select 4 and submit, with 4 mistakes allowed. Game covers can be shown on the tiles, a freeform mode lets you color-code your guesses, and a category or pair hint costs 1 life.",
+    "url": "https://pixellinkr.com",
+    "category": "Video Games"
+  },
+  {
     "name": "Daily Blocks",
     "description": "Drag pieces onto an 8x8 board that starts with stone blocks already in place. Pieces never rotate, and filling a whole row or column clears it. You hold 3 pieces and get the next 3 once all are placed, in the same order for everyone, with the set after that shown in advance. Your score is the number of pieces you place before none in your hand fits. 2 attempts a day.",
     "url": "https://playdailyblocks.com/play",
@@ -48,7 +168,7 @@
     "category": "Words"
   },
   {
-    "name": "Wordaround - Daily Word Puzzle",
+    "name": "Wordaround",
     "description": "2 letters are locked into fixed tiles of a word, such as the last 2 of a 6-letter word. Fill the open tiles around them to make as many valid words as you can in 4 minutes. Harder puzzles pay more per word, and each different J, K, Q, X or Z in a word adds 3 points. When time runs out you see every possible word, with the ones you found marked.",
     "url": "https://wordaround.app",
     "category": "Words"
