@@ -1,5 +1,131 @@
 [
   {
+    "name": "Zidiom",
+    "description": "Build a connected path of hexagons from the left side of the board to the right by answering questions in the language you are learning. Each hexagon asks you to fill a gap, correct a mistake, put words in order or pick the most natural reply, and more dots mean a harder question. A right answer claims the hexagon, while a wrong answer or a pass destroys it, so you have to find a way around the gap. There are 9 languages and 3 levels to choose from.",
+    "url": "https://zidiom.com",
+    "category": "Words"
+  },
+  {
+    "name": "Tierdle",
+    "description": "Place 7 items on the day's topic, such as iconic video game bosses, into tiers from S for best to F for worst, predicting where most other players put each one. Items come 1 at a time, and the crowd's votes are revealed after every pick. Matching the most-voted tier earns 1,000 points, and the further off you are, the fewer you get, for up to 7,000 in all. Several items can share a tier.",
+    "url": "https://tierdle.io",
+    "category": "Guessing"
+  },
+  {
+    "name": "Mr. Fill: Paint Line Puzzle",
+    "description": "Draw 1 line that covers every tile exactly once and ends on the palette. Stepping onto a paint pot changes the color of the line, and the pots have to be reached in a set order, from red through to purple on the biggest board. Colored rings must be crossed while the line is that color, and walls block the way. There are 3 boards, from an easy 6x6 to a hard 8x8, and your time is recorded.",
+    "url": "https://mrfill.app",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "TacticHunter Daily",
+    "description": "Look at a chess position and judge who is better and by how much, by dragging a bar between Black, equal and White. You get 1 guess at each of 5 positions, with no clock. After each guess you see a chess engine's verdict and a short explanation of it, and you can play the position out against the engine. The closer your guess, the more points you earn, up to 200 per position and 1000 in total.",
+    "url": "https://tactichunter.com/daily",
+    "category": "Tabletop Games"
+  },
+  {
+    "name": "Companybean",
+    "description": "Find a hidden real company in 10 guesses. Each guess is compared with the answer on industry, headquarters, market cap, revenue, employees, founding year and net margin. Every clue is marked as a match, close or far, and the number clues also show whether the answer is higher or lower. Hints start to open after 3 guesses.",
+    "url": "https://playbeanle.com/companybean",
+    "category": "Trivia"
+  },
+  {
+    "name": "Payoffbean",
+    "description": "A chart shows what a set of stock options should pay out at different prices. Recreate it by buying and selling calls, puts, a forward and cash, using at most 5 contracts and 2 of any one kind, and look for the cheapest mix that does it. Some pieces may be missing, so the obvious route isn't always open. You get 5 attempts and 3 hints.",
+    "url": "https://playbeanle.com/payoffbean",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Doublebean",
+    "description": "Match 5 business transactions, such as a company repaying part of a loan, to the journal entries that record them. Each entry shows which accounts are debited and which are credited, and there are more entries than transactions, so some are traps. The 3rd miss ends the puzzle, and a worked solution explains why each match is right.",
+    "url": "https://playbeanle.com/doublebean",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Cashbean",
+    "description": "Rebuild a company's cash flow statement by placing an amount tile on each line and choosing whether it adds or takes away cash. Work the amounts out from the balance sheet, income statement and notes, and watch for tiles that belong nowhere. The statement is right when it explains how opening cash became closing cash. You get 3 checks, and a worked solution explains every line.",
+    "url": "https://playbeanle.com/cashbean",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Scaleion",
+    "description": "See a weight, such as 6.2 ounces, and type anything you think weighs about that much, within 30 seconds. You earn up to 70 points for how close your pick is and up to 30 more for a rarer pick, but the rarity bonus only pays if you are close. Each weight is the average of a hidden item, and naming that item scores a perfect 100. There are 5 rounds, from feather-light to as heavy as a blue whale.",
+    "url": "https://scaleion.io",
+    "category": "Guessing"
+  },
+  {
+    "name": "Minecraft Seedle",
+    "description": "Press 1 button to roll a random Minecraft seed and score the world it creates within 2048 by 2048 blocks around the center. There are 111 things to score, such as villages, ocean monuments, ancient cities and rare biomes, and the rarer the find, the more emeralds it pays. Your total earns a rank from coal to netherite. You get 1 roll, and it is all luck.",
+    "url": "https://seedle.loch.tools",
+    "category": "Video Games"
+  },
+  {
+    "name": "Which Is Bigger?",
+    "description": "Pick which of 2 US places, from big cities to tiny towns, has more people before a short countdown runs out. There are 5 matchups, and harder ones multiply your points. Both populations are shown after each pick.",
+    "url": "https://which-is-bigger.com",
+    "category": "Geography"
+  },
+  {
+    "name": "Every Last Letter",
+    "description": "Make words from 25 letter tiles, using each tile only once. The letters don't need to touch, so any tiles left on the board can go into a word. Longer words score more, and using 23, 24 or all 25 letters adds a bonus of 25, 50 or 100 points. Every board has at least 1 solution that uses all 25.",
+    "url": "https://puzzlenook.games/?game=ell",
+    "category": "Words"
+  },
+  {
+    "name": "Sound of Sliver",
+    "description": "Hear a sliver of a song, as short as 0.3 seconds, and pick its title from a list of 6. If you miss, the next listen is longer but worth fewer points. A round is 10 songs from 1 theme, such as Christmas classics, running from easy to hard. You choose a difficulty before you start, which sets how long the first clip is, and you control everything with the click wheel of a retro music player.",
+    "url": "https://soundofsliver.com",
+    "category": "Music"
+  },
+  {
+    "name": "Characterdle",
+    "description": "3 puzzles about the Game of Thrones shows. In the first, guess a hidden character from Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. Each guess is compared with the answer on identity, houses, roles, first and last season, status and show, with arrows pointing to a higher or lower season. In the second, name who said a quote. In the third, put 5 events from Game of Thrones in the order they appear on screen, in 4 attempts at each of 5 difficulties.",
+    "url": "https://www.characterdle.com/got",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Beeline",
+    "description": "Spell words through touching tiles on a board of 61 lettered hexagons to build 1 connected path between any 2 opposite sides. Words can share tiles, tiles that touch count as connected even when they come from different words, and the center tile is a wildcard that can stand for any letter. Your score is the number of words you use, so fewer is better, measured against a perfect count.",
+    "url": "https://www.randomlittlepuzzles.com/beeline",
+    "category": "Words"
+  },
+  {
+    "name": "Slopdle",
+    "description": "Look at an AI-made image and rebuild the prompt behind it, guessing 1 word at a time. Small words such as A and AT are already filled in, and a correct guess fills in every place that word appears. A miss or a skip reveals the next clue: whether a word is a noun or an adjective, then its first letter, then the whole word. You are told when a guess is close in meaning to a hidden word. Finish in as few guesses as you can.",
+    "url": "https://slopdle.fun",
+    "category": "Visual"
+  },
+  {
+    "name": "Video Game Grid",
+    "description": "2 puzzles on a 3x3 grid. In the first, name the video game behind each of 9 screenshots, with the release year and a blank for every letter of the title as clues, and 5 lives. In the second, each cell needs any video game that fits both its row and its column, such as a real time strategy game about warfare.",
+    "url": "https://videogamegrid.io",
+    "category": "Video Games"
+  },
+  {
+    "name": "Wordzic",
+    "description": "Listen to a 30-second song clip, then find the word tied to that song in 10 tries. It can be a city, an animal, an object, a sport, a job or an idea, and its length changes from puzzle to puzzle. After each guess, green marks a letter in the right spot, yellow a letter that is elsewhere in the word and dark a letter that is not in it. After 3 guesses you can spend a try on a hint that places 1 letter.",
+    "url": "https://songtrivia.io/wordzic",
+    "category": "Music"
+  },
+  {
+    "name": "FloraWord",
+    "description": "Spell words from a rack of 10 letter tiles to beat a score goal in each of 3 rounds, with 4 words and 3 swaps of up to 5 tiles per round. A word scores its tile points plus a bonus for its length, times a multiplier that grows with longer words. Clearing a round earns coins, with extra for unused words, to spend in a shop on cards that boost your words, upgrades for single tiles and inks that raise the value of a word length. The last round adds a special rule, such as weakened E tiles. Everyone gets the same tiles and shop, with 1 attempt.",
+    "url": "https://floraword.com",
+    "category": "Words"
+  },
+  {
+    "name": "Stellardle",
+    "description": "Identify a constellation from its star pattern in 6 guesses, drawn from all 88 official constellations. Each wrong guess shows how far away the answer is on the sky in degrees, with an arrow for the compass direction to head in. A setting swaps those clues for the difference in declination and right ascension, the sky's version of latitude and longitude.",
+    "url": "https://www.stellardle.com",
+    "category": "Nature"
+  },
+  {
+    "name": "DeepBall",
+    "description": "Answer 7 NFL prompts, each asking for a player who fits a team, position, era or stat, with 35 seconds per prompt. A wrong guess costs only time, so you can keep trying until the play clock runs out. Your first correct answer is thrown downfield, and the rarer it is, the more yards it gains, from 10 for a household name up to far more for a deep cut. Your score is the total yards from all 7 prompts.",
+    "url": "https://deepball.io",
+    "category": "Sports"
+  },
+  {
     "name": "Moonchilla",
     "description": "Name something that fits each of 7 categories, such as a movie, a country or a food, with 30 seconds per category. Your first answer can be any length, but no answer can have more letters than the one before it. Each letter scores 1 point, meeting the round's bonus rule, such as using an R, doubles the points, and matching the maximum length exactly adds 5. Wrong answers cost only time, and running out of time scores 0. The more points you collect, the higher your chinchilla astronaut climbs.",
     "url": "https://moonchilla.com",
