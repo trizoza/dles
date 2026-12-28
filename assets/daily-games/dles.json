@@ -1,5 +1,29 @@
 [
   {
+    "name": "Tough Egg",
+    "description": "Guide a running egg through a side-scrolling obstacle level with 1 button, a click or the space bar. The egg never stops, and what the button does changes along the way: jump, hold to fly up, flap, or flip between floor and ceiling. Touch a spike, saw, wall or lava pit and you die, then try again from the last flag you reached. Everyone gets the same level, and beating it before the day ends wins an egg skin you can't get later. The fewer deaths on your best run, the higher you rank. 100 regular levels are there for practice.",
+    "url": "https://toughegg.app",
+    "category": "Video Games"
+  },
+  {
+    "name": "SevenGrid Pixel",
+    "description": "Fill in boxes on a small grid that is always 7 wide. The numbers beside each row and above each column give the lengths of its filled groups in order, with at least 1 empty box between groups. Mark boxes you know are empty with a cross. Every grid has 1 solution that never needs a guess, and solving it turns the boxes into a full-color picture. A harder mode hides some of the numbers, a hint explains the next box, and past puzzles stay in the archive.",
+    "url": "https://sevengrid.app/puzzle",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Outword",
+    "description": "Outscore the computer over 6 rows by playing one 6-letter word per row. Every cell has a value from -9 to +9 and every letter is worth 1 to 3, and a letter scores its own value times the cell it lands on, so rare letters belong on big plus cells and common ones on the minus cells. You and the computer take turns opening a row, and the other side gets 1 try to steal it with a higher-scoring word. The winning word's points go to whoever takes the row. All words must contain the same given letter, and no word can be played twice. The computer has 3 strength levels.",
+    "url": "https://play-outword.com",
+    "category": "Words"
+  },
+  {
+    "name": "Ankillion",
+    "description": "Name 1 thing that fits each of 7 medical prompts, such as a cause of dizziness, with 30 seconds per prompt. Wrong answers cost nothing, so keep trying until the time runs out, but the first accepted answer is the one you keep. The rarer it is, the more it scores and the higher the rank of the patient behind the X-ray screen, from 10 points for a Premed to 100 for a Professor, so a perfect score is 700. A skip or running out of time scores 0.",
+    "url": "https://ankillion.io",
+    "category": "Trivia"
+  },
+  {
     "name": "Zidiom",
     "description": "Build a connected path of hexagons from the left side of the board to the right by answering questions in the language you are learning. Each hexagon asks you to fill a gap, correct a mistake, put words in order or pick the most natural reply, and more dots mean a harder question. A right answer claims the hexagon, while a wrong answer or a pass destroys it, so you have to find a way around the gap. There are 9 languages and 3 levels to choose from.",
     "url": "https://zidiom.com",
@@ -4426,18 +4450,6 @@
     "description": "Around 7,000 words appear exactly once in Moby-Dick. One of them is shown inside a heavily redacted paragraph, and you name the chapter it came from by picking off the full list of chapter titles. Each guess is told whether the chapter number is too high or too low, strikes out everything ruled out, and uncovers a little more of the surrounding text. You get 6 guesses.",
     "url": "https://www.mobydickery.com/mobydordle/",
     "category": "Trivia"
-  },
-  {
-    "name": "Keysmash",
-    "description": "Words appear stripped of their vowels, and you type the missing ones back in. The consonants stay fixed as scaffolding, every answer ties to 1 hidden theme, and Y counts as a vowel.",
-    "url": "https://www.netflix.com/tudum/puzzled/keysmash/daily",
-    "category": "Words"
-  },
-  {
-    "name": "Shapes",
-    "description": "Fit a set of geometric pieces together so they fill a given silhouette exactly. Tap a piece to pick it up, turn it with the rotation ring, then drag it into position. Every piece has to be used and none may overlap.",
-    "url": "https://www.netflix.com/tudum/puzzled/shapes/daily",
-    "category": "Visual"
   },
   {
     "name": "Waywords",
