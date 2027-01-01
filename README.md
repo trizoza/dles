@@ -48,7 +48,7 @@ The magic of Wordle was partly accomplished thanks to the effort of Josh Wardle'
 
 #### Norvig filtered
 
-The **`norvig-*`** lists are ranked with Peter Norvig's [word-frequency data](https://www.norvig.com/ngrams/) — the [count_1w.txt](https://www.norvig.com/ngrams/count_1w.txt) list of the ⅓-million most frequent words, derived from the Google Web Trillion Word Corpus and released under the MIT license. A script ranked every ENABLE word of each letter length by its frequency and produced an ordered list and I kept top 30% of each list. Then Claude Fable individually judged: proper nouns/brands/vulgar/foreign and common-but-lower-frequency words at the fuzzy zone deciding to keep vs cut.
+The **`norvig-*`** lists are ranked with Peter Norvig's [word-frequency data](https://www.norvig.com/ngrams/) — the [count_1w.txt](https://www.norvig.com/ngrams/count_1w.txt) list of the ⅓-million most frequent words, derived from the Google Web Trillion Word Corpus and used here only to rank the words. A script ranked every ENABLE word of each letter length by its frequency and produced an ordered list and I kept top 30% of each list. Then Claude Fable individually judged: proper nouns/brands/vulgar/foreign and common-but-lower-frequency words at the fuzzy zone deciding to keep vs cut.
 
 - [4 letter popular words (Norvig)](assets/words/enable/norvig-most-popular-4-letter-words.txt) - 2067 words
 - [5 letter popular words (Norvig)](assets/words/enable/norvig-most-popular-5-letter-words.txt) - 3743 words
@@ -120,9 +120,11 @@ This is an open source project and contributions are welcome. If you know of a w
 
 ## License
 
-Everything I created for this repo is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): use it for anything, including commercial games, with no credit required. That covers the site code, the ENABLE word lists, the `norvig-*` lists, the game descriptions, and the hints and other fields I added to the phrase lists. Contributions are accepted under the same terms.
+Everything I created for this repo is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): use it for anything, including commercial games, with no credit required. That covers the site code, my selection in the `norvig-*` lists, the game descriptions, and the hints and other fields I added to the phrase lists. Contributions are accepted under the same terms.
 
-CC0 can only cover what's mine to give away, so there are three exceptions:
+CC0 can only cover what's mine to give away, so there are four exceptions:
+
+**The ENABLE word lists** aren't mine. ENABLE was compiled by Alan Beale and M. Cooper, who [released it into the public domain](https://sources.debian.org/src/scowl/6-2/r/enable/README). I only split it by word length, and I claim no rights in it. No credit is required, but the authors ask for a mention.
 
 **The `wordfreq-*` lists** are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) instead, because they were selected using data from [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, which is under that license. If you use one, credit wordfreq and this collection, and share any changed version of the list under the same license.
 
