@@ -1,5 +1,197 @@
 [
   {
+    "name": "Swishbit",
+    "description": "Answer 7 NBA prompts, such as a point guard who has made an All-NBA team, with 25 seconds each. Wrong guesses cost only time, so keep trying until the clock runs out. The rarer your correct answer, the better the shot, from a layup worth 10 points to a poster dunk worth 100. Before the last prompt you can go double or nothing, where a 45-point answer or better counts twice and anything less scores 0. Finished games earn packs of player cards, which build a starting 5 for matches where your answers decide every pass, shot and steal.",
+    "url": "https://swishbit.com",
+    "category": "Sports"
+  },
+  {
+    "name": "Geo Pinpoint",
+    "description": "4 geography puzzles, most of them on a 3D globe: find a mystery country from how warm or cold your guesses are, name a country from its outline, name one from its flag, and list every neighbor of a given country. Extra games include pinning the point on the exact opposite side of the planet from a city, estimating the distance between 2 cities, and a tour that asks 5 facts about 1 country.",
+    "url": "https://geo-pinpoint.vercel.app",
+    "category": "Geography"
+  },
+  {
+    "name": "Headshots",
+    "description": "See photos of 5 actors and name a film any 1 of them appears in. The less known the actor and the film, the more points you score. There are 3 lineups and 6 guesses in total. A miss costs a guess, and so does a hint card, which offers 1 film per actor with only 1 of them correct.",
+    "url": "https://smashcut.games/headshots",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Typecast",
+    "description": "Name an actor from a list of their films with the titles blanked out, leaving only the year, genre, rating and length of each title. You have 15 guesses. A wrong guess shows whether that actor is in one of the films, was born in the same decade or shares genres with the answer. Hint cards cost up to 3 guesses. After the first actor, stop or risk your points on 2 harder ones.",
+    "url": "https://smashcut.games/typecast",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "On Location",
+    "description": "Look around a 360° sketch of a filming location and name the movie it appears in. You have 5 guesses. Hint cards cost 1 guess each, such as one that adds a detail from the film to the scene. A correct answer scores 1,000 points, plus 1,000 for every guess left and a bonus for speed.",
+    "url": "https://smashcut.games/onlocation",
+    "category": "Movies and Series"
+  },
+  {
+    "name": "Chess411 Daily Puzzle Challenge",
+    "description": "Solve as many chess puzzles as you can by finding the best move in positions from real games. They start at a beginner rating of about 400, and each is harder than the last, up to above 2000. A wrong move costs 1 of your 3 lives, and the run ends when all are gone. Your score is the number of puzzles solved, with a clock timing the run.",
+    "url": "https://chess411.com/daily-chess-puzzle-challenge",
+    "category": "Tabletop Games"
+  },
+  {
+    "name": "GeoDuo",
+    "description": "A single line on an empty map is the border between 2 countries or territories. Name both in 6 guesses. A country you get right turns green and can stay in your next guess. Each wrong guess unlocks a hint: the regions, the border's length, the outline of each country and finally their initials.",
+    "url": "https://geoduo.org/en/",
+    "category": "Geography"
+  },
+  {
+    "name": "PokerSolo",
+    "description": "Place 25 cards on a 5x5 grid, 1 at a time, without knowing which card comes next. A placed card can never be moved. All 5 rows and 5 columns then score as poker hands, from 2 points for a pair to 100 for a royal flush, and the aim is the highest total. Everyone gets the same deck and only 1 attempt.",
+    "url": "https://pokersolo.app/daily",
+    "category": "Tabletop Games"
+  },
+  {
+    "name": "NEARISH",
+    "description": "Answer 5 questions whose answer is a number, such as how many tons of rock were blasted away to carve Mount Rushmore. Type 1 estimate for each and lock it in. The closer you land, the more points you score, up to 100 per question and 500 in total.",
+    "url": "https://nearishgame.com",
+    "category": "Guessing"
+  },
+  {
+    "name": "Akagram Game",
+    "description": "Place bulbs on a grid so that every open cell is lit. A bulb shines along its row and column until a wall stops it, and no 2 bulbs may shine on each other. Numbered walls say how many bulbs touch their sides, and a number beside each row and column says how many bulbs belong in that line. There are 3 boards a day, plus 2 larger bonus boards.",
+    "url": "https://akagramgame.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "NINE2ZERO",
+    "description": "Turn all 9 tiles of a 3×3 grid dark. Each tile shows what pressing it changes: itself and the tiles beside it, itself and its diagonal neighbors, its whole row or its whole column. Some tiles shift their row 1 step to the right instead. Every change moves a tile to its next color, so a move that darkens one tile can light up another. There are 3 boards a day, from beginner to expert, and the hardest has 3 colors to cycle through instead of 2. The fewer moves, the better.",
+    "url": "https://www.mindyardgames.com/nine2zero/?lang=en",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "012",
+    "description": "Slide bars across the rows and up and down the columns until each number is covered by exactly that many bars. A 2 needs a horizontal and a vertical bar crossing on it, a 1 needs only one of them and a 0 has to stay clear. There are 4 boards a day, Dawn, Noon, Dusk and Midnight, going from easy to expert, and each has a par to match.",
+    "url": "https://012.game/play?c=dlesgg",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "Jawpot",
+    "description": "Each of 5 questions names a category, such as ice cream flavors. Pick how many you can name, such as 3, 5, 8 or 12, then type them before a monster's jaw shuts. Every right answer props the jaw open a little longer. Name them all to win that many teeth, then stop or risk them for 2 more. Falling 1 short keeps half. If you know nothing about a category, you can switch to multiple choice.",
+    "url": "https://jawpot.com",
+    "category": "Trivia"
+  },
+  {
+    "name": "Rarewords",
+    "description": "Give 1 word for each of 5 prompts, such as a word beginning with DE or another word for angry, with 45 seconds per prompt. Any real word that fits counts, but the first accepted one is locked in, so aim for one few people would think of. Each word is ranked Common, Familiar, Rare or Singular, and Singular is a rare word none of the last 1,000 players gave.",
+    "url": "https://pzlgames.com/games/rarewords",
+    "category": "Words"
+  },
+  {
+    "name": "Room Guessr",
+    "description": "Look at pictures of 5 real historic rooms and work out where and when each one is from. Drop a pin on the world map for the place and move a slider to the year of the picture. The closer both are, the more you score, up to 5,000 points a room.",
+    "url": "https://snuug.app/room-guessr",
+    "category": "History"
+  },
+  {
+    "name": "PricePoint",
+    "description": "Guess the price of 5 real items, 1 at a time. Each comes with a photo, a short description, and the date and country its price is from. Type your price on the keypad, and the closer you are, the more points you get.",
+    "url": "https://pricepoint.gg/daily?src=dlesgg",
+    "category": "Guessing"
+  },
+  {
+    "name": "Picky",
+    "description": "Work out a frog's secret rule about what it eats. You start with 1 thing it ate and 1 it spat out. Type any real thing, such as a sock, and the frog eats it if it fits the rule or spits it out if it doesn't. Rules are about the things themselves, such as being yellow, never about spelling. When you think you have it, type the rule. The fewer bites you need, the better.",
+    "url": "https://picky.wtf",
+    "category": "Guessing"
+  },
+  {
+    "name": "Celuj w niszę!",
+    "description": "Answer 7 questions in Polish, such as a flavor of chocolate bar, with 20 to 24 seconds for each. Wrong answers cost nothing, so keep trying until the time runs out, but the first accepted answer is the one you keep. The fewer players think of it, the more it scores, from 10 points for an obvious answer up to 100 for the 1 hidden golden one.",
+    "url": "https://wnisze.pl",
+    "category": "Trivia"
+  },
+  {
+    "name": "Rotatle",
+    "description": "Turn a 3D shape made of cubes until it matches the 3 shadows on the walls around it, then submit. You get 3 tries for each of 3 shapes, and fewer moves is better. After each try, 3 tiles tell you whether the correct face points left, back and down, or whether it is a quarter turn or a half turn off.",
+    "url": "https://rotatle.com",
+    "category": "Visual"
+  },
+  {
+    "name": "Dialect",
+    "description": "Decode an invented language from example sentences written in glyphs with their English under them. Work out which glyph is which word, and what the small marks around a glyph add, such as past, future, not or more than one. Each of 3 steps asks you to translate a new sentence before the next clues open. Then a quick quiz tests what you learned, without your notes.",
+    "url": "https://www.perdiem.games/dialect",
+    "category": "Words"
+  },
+  {
+    "name": "Shople",
+    "description": "Find the mystery brand in 10 guesses from a list of 2,000. Each guess is compared with the answer on 8 clues: headquarters, founding year, employees, revenue, ownership, industry, sub-industry and where you would buy it. Green means a match, yellow means close and gray means no match, and arrows show whether the number is higher or lower. You can pick a hint after guesses 4 and 8.",
+    "url": "https://playshople.com/?utm_source=dlesgg&utm_medium=directory&utm_campaign=launch",
+    "category": "Guessing"
+  },
+  {
+    "name": "Ask and Guess",
+    "description": "Find the mystery word among 20 possible answers by typing yes-or-no questions, such as whether it is served hot. An AI answers each one, and you cross out the words that no longer fit. Guess the word when you are sure, in as few questions as you can. There are 3 words a day, 1 each for foods, countries and Clash Royale.",
+    "url": "https://askandguess.com",
+    "category": "Guessing"
+  },
+  {
+    "name": "PipPeek Daily",
+    "description": "Find the 1 tile that is different in each of 5 grids, which grow from 3×3 to 7×7. In 3 rounds a small detail of a picture has changed, in 1 a tile is a slightly different shade, and in 1 a tile moves out of rhythm. The clock runs from your first find to your last, and everyone gets the same grids.",
+    "url": "https://pippeek.com/daily",
+    "category": "Visual"
+  },
+  {
+    "name": "Opening Guessr",
+    "description": "Name the anime from its opening theme. The pick of the day, in the Community tab, is an opening suggested by a player. You have 5 to 8 tries depending on its difficulty, and the video unlocks after 4. There are also 5-round games to play any time, with openings picked by difficulty, by popularity or from your own anime list. There, naming one by ear earns 1,000 points and with a blurred video 500.",
+    "url": "https://www.opguessr.com",
+    "category": "Music"
+  },
+  {
+    "name": "Daily Sleeve",
+    "description": "Name the artist from a small detail of an album cover. Each wrong guess or skip shows more of the cover, over 6 views, and lowers the points you can get. Then name the album and guess the year it came out, for up to 1,000 points in total.",
+    "url": "https://dailysleeve.com",
+    "category": "Music"
+  },
+  {
+    "name": "Glimmer Haul",
+    "description": "Hold to grow a ring out from the center and release to shrink it back, collecting the stars inside. You have 75 seconds. Bringing back 3 or 4 stars in one trip scores double, and 5 or more triple, but stars you hold for too long fade. Hitting a spike drops the stars you carry and costs 1 of your 3 chances. Everyone gets the same pattern, and you can retry for a better score.",
+    "url": "https://glimmer.dayplaygames.com",
+    "category": "Misc"
+  },
+  {
+    "name": "Crown Thief",
+    "description": "Place 1 crown in every row and every column of a colored grid, with no 2 crowns touching, not even at a corner. 1 color is the thief and holds 2 crowns, 1 color was robbed and holds none, and every other color holds exactly 1. Work out which color is which as you solve. Each board has 1 solution you can reach without guessing, and boards grow from 6×6 on Monday to 8×8 at the weekend.",
+    "url": "https://vogimo.com/original/crown-thief",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "World Bluff Cup",
+    "description": "Read 5 cards, each with a surprising claim, such as a jail for polar bears in Canada, and decide whether it is true or a bluff before the timer runs out. Throw the card right for true or left for bluff. After each card you see whether you were right, and a bluff is swapped for a real fact on the same subject. Your score is how many of the 5 you got right.",
+    "url": "https://worldbluffcup.pages.dev/daily",
+    "category": "Trivia"
+  },
+  {
+    "name": "Spletters",
+    "description": "Make 2 different words of at least 3 letters from 1 rack of letter tiles, using each tile at most once. A letter spent on the first word is gone for the second, and leftover tiles are allowed. You lock in 1 pair for up to 100 points: 70 for using all the tiles, 20 for rare words and 10 for speed.",
+    "url": "https://spletters.com",
+    "category": "Words"
+  },
+  {
+    "name": "Destimation",
+    "description": "Answer 8 questions whose answer is a number, such as how many gorillas weigh the same as a giraffe, typing 1 estimate for each within 25 seconds. The closer your estimate, the further you kick the ball, from about 1 km for a wild miss to 100 km when you are within 2%. Each kick starts where the last one landed, and the aim is to travel from a field all the way to the Moon.",
+    "url": "https://playdestimation.com",
+    "category": "Numbers and Logic"
+  },
+  {
+    "name": "build5",
+    "description": "Answer 5 questions by putting 5 items in order, such as metals from densest to least dense, with 45 seconds for each question. Every item in its correct spot adds a floor to your tower. Submit within 15 seconds with at least 3 right and you get a bonus floor. The aim is to build the tallest tower you can.",
+    "url": "https://playbuild5.app",
+    "category": "Trivia"
+  },
+  {
+    "name": "Twin Fames",
+    "description": "Name something from a given category that is as famous as an unrelated target, such as a US state as famous as Billy Ray Cyrus. Fame is measured by Wikipedia views in a typical month, and anything with a Wikipedia page counts if it fits the category. You get 1 guess per matchup, and the closer the 2 are in fame, the more of the 100 points you earn. There are 5 matchups, for a top score of 500.",
+    "url": "https://twinfames.io",
+    "category": "Guessing"
+  },
+  {
     "name": "Tough Egg",
     "description": "Guide a running egg through a side-scrolling obstacle level with 1 button, a click or the space bar. The egg never stops, and what the button does changes along the way: jump, hold to fly up, flap, or flip between floor and ceiling. Touch a spike, saw, wall or lava pit and you die, then try again from the last flag you reached. Everyone gets the same level, and beating it before the day ends wins an egg skin you can't get later. The fewer deaths on your best run, the higher you rank. 100 regular levels are there for practice.",
     "url": "https://toughegg.app",
@@ -3710,7 +3902,7 @@
   {
     "name": "Luminary",
     "description": "3 questions per round, each presenting a sentence clue and a lineup of 4 actor photos. Pick the actor that fits the clue and lock in. Some questions ask you to identify all matching actors from the set. 45 seconds per question, one shot, no retries. Score up to 3/3 and compete on the leaderboard.",
-    "url": "https://play-luminary.com",
+    "url": "https://plot-hole.com/play/actors/",
     "category": "Movies and Series"
   },
   {
@@ -3848,7 +4040,7 @@
   {
     "name": "TV-Addict",
     "description": "Identify a TV show from 5 plot clues revealed one at a time, starting vague and growing more obvious. Type a guess or skip to unlock the next clue; the earlier you nail it, the higher your score — 5 points on the first clue down to 1 on the last, and 0 if you miss them all.",
-    "url": "https://tv-addict.com",
+    "url": "https://plot-hole.com/play/tv/",
     "category": "Movies and Series"
   },
   {
@@ -5416,12 +5608,6 @@
     "description": "Estimate the list price of a house from a photo and a clue. Each wrong answer says whether you were high or low and hands over another photo and clue, and landing within 5 percent wins. 6 attempts.",
     "url": "https://housle.house",
     "category": "Guessing"
-  },
-  {
-    "name": "Historydle",
-    "description": "4 history rounds sharing one menu. Identify a figure from a list of attributes, name the speaker behind a quotation, recognise a portrait, or place a landmark.",
-    "url": "https://historydle.com",
-    "category": "History"
   },
   {
     "name": "Daily Crypticle",
